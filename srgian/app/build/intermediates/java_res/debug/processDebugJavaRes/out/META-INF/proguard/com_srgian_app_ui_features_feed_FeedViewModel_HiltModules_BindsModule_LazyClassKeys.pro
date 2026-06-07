@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.srgian.app.ui.features.feed.FeedViewModel

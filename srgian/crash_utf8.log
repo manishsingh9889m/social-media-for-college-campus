@@ -1,0 +1,1233 @@
+﻿--------- beginning of system
+02-25 22:44:15.291  2325  9607 D PowerUI : can't show warning due to - plugged: true status unknown: false
+02-25 22:44:15.295  1867  1867 V UiModeManager: updateLocked: null action, mDockState=0, category=null
+02-25 22:44:15.296  1867  1867 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mNightMode=com.android.server.UiModeManagerService$1@fbaa213; mNightModeCustomType=-1; uiMode=33
+--------- beginning of main
+02-25 22:44:15.299 26434 26434 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+02-25 22:44:15.334 26434 26434 I app_process: MMAP_TRYLOCK is supported in uffd errno:2 addr:0x7493102000 size:4096
+02-25 22:44:15.346 26434 26434 I AndroidRuntime: Using default boot image
+02-25 22:44:15.346 26434 26434 I AndroidRuntime: Leaving lock profiling enabled
+02-25 22:44:15.364 26434 26434 I app_process: Using CollectorTypeCMC GC.
+02-25 22:44:15.554 26434 26434 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+02-25 22:44:15.585 26434 26434 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+02-25 22:44:15.585 26434 26434 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+02-25 22:44:15.585 26434 26434 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+02-25 22:44:15.590 26434 26434 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+02-25 22:44:15.593 26434 26434 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+02-25 22:44:15.599 26434 26434 I app_process: Priority-to-niceness mapping: 19, 16, 13, 10, 0, -2, -4, -5, -6, -8
+02-25 22:44:15.652 26434 26434 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+02-25 22:44:15.653 26434 26434 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+02-25 22:44:15.654 26434 26434 W Monkey  : args: [-p, com.srgian.app, -c, android.intent.category.LAUNCHER, 1]
+02-25 22:44:15.654 26434 26434 W Monkey  :  arg: "-p"
+02-25 22:44:15.654 26434 26434 W Monkey  :  arg: "com.srgian.app"
+02-25 22:44:15.654 26434 26434 W Monkey  :  arg: "-c"
+02-25 22:44:15.654 26434 26434 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+02-25 22:44:15.654 26434 26434 W Monkey  :  arg: "1"
+02-25 22:44:15.654 26434 26434 W Monkey  : data="com.srgian.app"
+02-25 22:44:15.654 26434 26434 W Monkey  : data="android.intent.category.LAUNCHER"
+02-25 22:44:15.758  1867  2470 D ActivityTaskManager: setActivityController: android.app.IActivityController$Stub$Proxy@6d1dea6,imAMonkey=true
+02-25 22:44:15.762  1867  2470 W ActivityManager: registerReceiverWithFeature: no app for null
+02-25 22:44:15.788  1867  2470 W PackageManager: Missing required system package: org.telegram.messenger, but found with extended search.
+02-25 22:44:15.788  1867  2470 W PackageManager: Missing required system package: org.mozilla.firefox, but found with extended search.
+02-25 22:44:15.789  1867  2470 W PackageManager: Missing required system package: net.one97.paytm, but found with extended search.
+02-25 22:44:15.789  1867  2470 W PackageManager: Missing required system package: naukriApp.appModules.login, but found with extended search.
+02-25 22:44:15.789  1867  2470 W PackageManager: Missing required system package: in.workindia.nileshdungarwal.workindiaandroid, but found with extended search.
+02-25 22:44:15.789  1867  2470 W PackageManager: Missing required system package: in.swiggy.android.instamart, but found with extended search.
+02-25 22:44:15.790  1867  2470 W PackageManager: Missing required system package: in.swiggy.android, but found with extended search.
+02-25 22:44:15.790  1867  2470 W PackageManager: Missing required system package: in.startv.hotstar, but found with extended search.
+02-25 22:44:15.790  1867  2470 W PackageManager: Missing required system package: in.nic.up.jansunwai.upjansunwai, but found with extended search.
+02-25 22:44:15.790  1867  2470 W PackageManager: Missing required system package: in.gov.uidai.mAadhaarPlus, but found with extended search.
+02-25 22:44:15.791  1867  2470 W PackageManager: Missing required system package: in.gov.eci.app, but found with extended search.
+02-25 22:44:15.791  1867  2470 W PackageManager: Missing required system package: in.cricketexchange.app.cricketexchange, but found with extended search.
+02-25 22:44:15.791  1867  2470 W PackageManager: Missing required system package: in.amazon.mShop.android.shopping, but found with extended search.
+02-25 22:44:15.791  1867  2470 W PackageManager: Missing required system package: free.vpn.unblock.proxy.turbovpn.lite, but found with extended search.
+02-25 22:44:15.791  1867  2470 W PackageManager: Missing required system package: com.zip.unzip.zipextractor.raropener.zipfile, but found with extended search.
+02-25 22:44:15.792  1867  2470 W PackageManager: Missing required system package: com.zeptoconsumerapp, but found with extended search.
+02-25 22:44:15.792  1867  2470 W PackageManager: Missing required system package: com.whereismytrain.android, but found with extended search.
+02-25 22:44:15.792  1867  2470 W PackageManager: Missing required system package: com.whatsapp.w4b, but found with extended search.
+02-25 22:44:15.792  1867  2470 W PackageManager: Missing required system package: com.whatsapp, but found with extended search.
+02-25 22:44:15.793  1867  2470 W PackageManager: Missing required system package: com.tripledot.solitaire, but found with extended search.
+02-25 22:44:15.793  1867  2470 W PackageManager: Missing required system package: com.testbook.tbapp, but found with extended search.
+02-25 22:44:15.793  1867  2470 W PackageManager: Missing required system package: com.swishme.moto, but found with extended search.
+02-25 22:44:15.794  1867  2470 W PackageManager: Missing required system package: com.srgian.app, but found with extended search.
+02-25 22:44:15.794  1867  2470 W PackageManager: Missing required system package: com.sonyliv, but found with extended search.
+02-25 22:44:15.794  1867  2470 W PackageManager: Missing required system package: com.snapmint.customerapp, but found with extended search.
+02-25 22:44:15.794  1867  2470 W PackageManager: Missing required system package: com.shopify.mobile, but found with extended search.
+02-25 22:44:15.794  1867  2470 W PackageManager: Missing required system package: com.ril.ajio, but found with extended search.
+02-25 22:44:15.795  1867  2470 W PackageManager: Missing required system package: com.rgvikramjeet, but found with extended search.
+02-25 22:44:15.795  1867  2470 W PackageManager: Missing required system package: com.rarlab.rar, but found with extended search.
+02-25 22:44:15.795  1867  2470 W PackageManager: Missing required system package: com.rapido.passenger, but found with extended search.
+02-25 22:44:15.795  1867  2470 W PackageManager: Missing required system package: com.phonepe.app, but found with extended search.
+02-25 22:44:15.795  1867  2470 W PackageManager: Missing required system package: com.openai.chatgpt, but found with extended search.
+02-25 22:44:15.795  1867  2470 W PackageManager: Missing required system package: com.niksoftware.snapseed, but found with extended search.
+02-25 22:44:15.796  1867  2470 W PackageManager: Missing required system package: com.myntra.android, but found with extended search.
+02-25 22:44:15.796  1867  2470 W PackageManager: Missing required system package: com.myairtelapp, but found with extended search.
+02-25 22:44:15.796  1867  2470 W PackageManager: Missing required system package: com.mxtech.videoplayer.ad, but found with extended search.
+02-25 22:44:15.796  1867  2470 W PackageManager: Missing required system package: com.multi.atoms.multi, but found with extended search.
+02-25 22:44:15.796  1867  2470 W PackageManager: Missing required system package: com.mm.android.direct.g_CMOB_XU, but found with extended search.
+02-25 22:44:15.796  1867  2470 W PackageManager: Missing required system package: com.microsoft.office.word, but found with extended search.
+02-25 22:44:15.797  1867  2470 W PackageManager: Missing required system package: com.meesho.supply, but found with extended search.
+02-25 22:44:15.797  1867  2470 W PackageManager: Missing required system package: com.marutisuzuki.rewards, but found with extended search.
+02-25 22:44:15.797  1867  2470 W PackageManager: Missing required system package: com.linkedin.android, but found with extended search.
+02-25 22:44:15.797  1867  2470 W PackageManager: Missing required system package: com.lgeha.nuts, but found with extended search.
+02-25 22:44:15.797  1867  2470 W PackageManager: Missing required system package: com.lenskart.app, but found with extended search.
+02-25 22:44:15.798  1867  2470 W PackageManager: Missing required system package: com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge, but found with extended search.
+02-25 22:44:15.798  1867  2470 W PackageManager: Missing required system package: com.jio.media.ondemand, but found with extended search.
+02-25 22:44:15.798  1867  2470 W PackageManager: Missing required system package: com.jio.media.jiobeats, but found with extended search.
+02-25 22:44:15.798  1867  2470 W PackageManager: Missing required system package: com.jio.jse, but found with extended search.
+02-25 22:44:15.798  1867  2470 W PackageManager: Missing required system package: com.jeffprod.cubesolver, but found with extended search.
+02-25 22:44:15.798  1867  2470 W PackageManager: Missing required system package: com.ixigo.train.ixitrain, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.internshala.app, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.instagram.barcelona, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.instagram.android, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.inmobi.weather, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.indeed.android.jobsearch, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.gov.ssc, but found with extended search.
+02-25 22:44:15.799  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.podcasts, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.nbu.paisa.user, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.fitness, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.chromecast.app, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.bard, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.authenticator2, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.adm, but found with extended search.
+02-25 22:44:15.800  1867  2470 W PackageManager: Missing required system package: com.fss.iob6, but found with extended search.
+02-25 22:44:15.801  1867  2470 W PackageManager: Missing required system package: com.fsn.nykaa, but found with extended search.
+02-25 22:44:15.801  1867  2470 W PackageManager: Missing required system package: com.freelancer.android.messenger, but found with extended search.
+02-25 22:44:15.801  1867  2470 W PackageManager: Missing required system package: com.fourtechnologies.mynetdiary.ad, but found with extended search.
+02-25 22:44:15.801  1867  2470 W PackageManager: Missing required system package: com.flipkart.android, but found with extended search.
+02-25 22:44:15.801  1867  2470 W PackageManager: Missing required system package: com.facebook.orca, but found with extended search.
+02-25 22:44:15.801  1867  2470 W PackageManager: Missing required system package: com.facebook.katana, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.example.srgian1, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.eci.citizen, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.digilocker.android, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.cv.docscanner, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.cpplusworld.ezykamp, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.bt.bms, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.block.juggle, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.bewakoof.bewakoof, but found with extended search.
+02-25 22:44:15.802  1867  2470 W PackageManager: Missing required system package: com.bergervis, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: com.bankofbaroda.mconnect, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: com.balaji.alt, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: com.application.zomato, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: com.amazon.avod.thirdpartyclient, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: app.netmirror.netmirrornew, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: app.netmirror.netmirror, but found with extended search.
+02-25 22:44:15.803  1867  2470 W PackageManager: Missing required system package: ai.x.grok, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: in.indwealth, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.video.fun.app, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.truecaller, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.spotify.music, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.snapchat.android, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.opera.browser, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.jio.myjio, but found with extended search.
+02-25 22:44:15.804  1867  2470 W PackageManager: Missing required system package: com.grofers.customerapp.lit, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.grofers.customerapp, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.photosgo, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.magazines, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.docs.editors.slides, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.docs.editors.sheets, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.google.android.apps.docs.editors.docs, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.crunchyroll.crunchyroid, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.canva.editor, but found with extended search.
+02-25 22:44:15.805  1867  2470 W PackageManager: Missing required system package: com.brave.browser, but found with extended search.
+02-25 22:44:15.823  1867  2470 W PackageManager: Missing required system package: com.srgian.app, but found with extended search.
+02-25 22:44:15.824  1867  2470 W ActivityTaskManager: callingPackage for (uid=2000, pid=26434) has no WPC
+02-25 22:44:15.825  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.825  1867  2470 I SettingsAccessControlPolicy: isDeviceSettingsChangeDisabled: value -> false
+02-25 22:44:15.827  1867  2470 D CompatChangeReporter: Compat change id reported: 151861875; UID 10466; state: ENABLED
+02-25 22:44:15.827  1867  2470 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+02-25 22:44:15.832  1867  2470 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@d9ccbce9 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+02-25 22:44:15.834  1867  2470 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+02-25 22:44:15.834  1867  2470 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+02-25 22:44:15.835  1867  2470 D CompatChangeReporter: Compat change id reported: 306666082; UID 10466; state: ENABLED
+02-25 22:44:15.836  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.836  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.836  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.836  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.837  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.837  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid true user set display id 0, current focus display 0
+02-25 22:44:15.837  1195  1585 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+02-25 22:44:15.838  1867  2470 D ActivityTaskManager: sendShowDecorCaptionWindow Task is not organized Task{73ce91a #1896 type=undefined}
+02-25 22:44:15.838  1867  2470 D ActivityTaskManager: sendShowDecorCaptionWindow Task is not organized Task{73ce91a #1896 type=undefined}
+02-25 22:44:15.840  1310  2889 I BufferQueueDebug: [Task=1896#4950](this:0xb4000074a6d3f820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.843  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.844  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid false user set display id 0, current focus display 0
+02-25 22:44:15.845  1867  2470 D ActivityTaskManager: getPreferredLaunchDisplay userset_displayid false user set display id 0, current focus display 0
+02-25 22:44:15.846  1310  2889 I BufferQueueDebug: [ActivityRecord{177523c u0 com.srgian.app/.MainActivity#4951](this:0xb4000074a6d48020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.847  1310  1310 I BufferQueueProducer: [FramebufferSurface](this:0xb4000074da3806d0,id:-1,api:1,p:1310,c:1310) queueBuffer: fps=0.57 dur=7060.10 max=6590.08 min=21.48
+02-25 22:44:15.847  1310  1713 I Scheduler: applyPolicy: UpdateRefreshRate 30 to 120 of group 0: [touch=0:0 touchBoost=0 scroll=0:0 idle=0:0]
+02-25 22:44:15.847  1310  1713 D DisplayModeController: setDesiredMode 0 {mode={fps=120.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}}, emitEvent=true, force=false}
+02-25 22:44:15.847  1310  1713 D Scheduler: MtkOverrideDuration: update vsync 120
+02-25 22:44:15.847  1310  1713 D Scheduler: MtkOverrideDuration: reset override duration
+02-25 22:44:15.847  1310  1713 I PowerHalWrapper: updateFps(): 120
+02-25 22:44:15.850  1867  2470 D PowerManagerService: nativeSetPowerMode ret:true mode:5 enabled:true duration ms: 0
+02-25 22:44:15.851  1249  1258 I mtkpower@impl: [setMode] type:5, enabled:1
+02-25 22:44:15.852  1249  1311 I libPowerHal: [perfLockAcq] idx:1 hdl:34824 hint:11 pid:1249 duration:3000 lock_user:mtkpower@1.0-se => ret_hdl:34824
+02-25 22:44:15.852  1249  1311 I libPowerHal: [setGPUFreq] LAUNCH user set gpu freq min:23, max:-1
+02-25 22:44:15.852  1249  1311 I libPowerHal: LAUNCH: set gpu opp level: 23
+02-25 22:44:15.853  1249  1311 I libPowerHal: LAUNCH: set gpu opp level max: 0
+02-25 22:44:15.854  1195  1585 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+02-25 22:44:15.854  1195  1680 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:0.566052,dur:7066.49,max:6584.22,min:24.86  
+02-25 22:44:15.854  1249  1311 I libPowerHal: [setGPUFreq] Soft min/max = (23, 0); Hard min/max = (36, 0)
+02-25 22:44:15.854  1249  1311 I libPowerHal: [setGPUFreq] final min/max = (23, 0)
+02-25 22:44:15.854  1249  1311 I libPowerHal: LAUNCH: set gpu opp level: 23
+02-25 22:44:15.854  1249  1311 I libPowerHal: LAUNCH: set gpu opp level max: 0
+02-25 22:44:15.855  1249  1311 I libPowerHal: [setClusterFreq] LAUNCH: sysfs_freq set cpu freq: 2000000 -1 2200000 -1 
+02-25 22:44:15.856  1867  2470 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.srgian.app/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (startActivityAsUser) (BAL_ALLOW_PERMISSION) result code=0
+02-25 22:44:15.857  1249  1311 I libPowerHal: [PE] LAUNCH update cmd:1408300, param:100
+02-25 22:44:15.857 26434 26434 I Monkey  : Events injected: 1
+02-25 22:44:15.857  1249  1311 I libPowerHal: [PE] LAUNCH update cmd:300c000, param:15
+02-25 22:44:15.857  2325  2378 V WindowManagerShell: Transition requested (#341): android.os.BinderProxy@913c66b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=1896 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.srgian.app/.MainActivity } baseActivity=ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} topActivity=ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} origActivity=null realActivity=ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} numActivities=1 lastActiveTime=521312350 supportsMultiWindow=true supportsGlobalFreeform=true resizeMode=1 isResizeable=true isAppLocked=false isShowDecorCaptionWindowRequest=false canKillAndRestart=false minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5a245c8} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 117 - 0, 0) topActivityInfo=ActivityInfo{80ad661 com.srgian.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2400 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 341 }
+02-25 22:44:15.857  1249  1311 I libPowerHal: [PE] LAUNCH update cmd:2054400, param:0
+02-25 22:44:15.857  1249  1311 I libPowerHal: set_data_partition_boost: value:1, scn:0xb40000775b166aa0
+02-25 22:44:15.858  1249  1311 I libPowerHal: set_f2fs_current_flush_merge:1
+02-25 22:44:15.858  1249  1311 I libPowerHal: [PE] LAUNCH update cmd:2c14000 param:1
+02-25 22:44:15.858  1249  1311 I libPowerHal: [PE] LAUNCH update cmd:1000000 param:0
+02-25 22:44:15.858  1867  1897 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@d9ccbce9 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+02-25 22:44:15.858  1249  1311 I libPowerHal: [perfLockRel] hdl:34821, idx:-1
+02-25 22:44:15.862  1867  2004 D CompatChangeReporter: Compat change id reported: 309578419; UID 10466; state: ENABLED
+02-25 22:44:15.863  1310  1382 D SurfaceFlinger: [SF client] NEW(0xb4000074a6638d80) for (2325:com.android.systemui)
+02-25 22:44:15.865  1867  2470 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+02-25 22:44:15.866  1867  2324 I PowerHalWrapper: amsBoostProcessCreate package:com.srgian.app 
+02-25 22:44:15.867  1249  1311 I libPowerHal: [perfLockRel] hdl:34097, idx:-1
+02-25 22:44:15.867  1249  1311 I libPowerHal: [perfLockAcq] idx:2 hdl:34825 hint:21 pid:1249 duration:10000 lock_user:mtkpower@1.0-se => ret_hdl:34825
+02-25 22:44:15.868  1249  1311 I libPowerHal: [perfLockRel] hdl:34096, idx:-1
+02-25 22:44:15.868  1867  2329 D ActivityTaskManager: setActivityController: null,imAMonkey=true
+02-25 22:44:15.872  2325  2378 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=193
+02-25 22:44:15.872  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:15.873  1867  2655 I AppsFilter: interaction: PackageSetting{e032de4 app.netmirror.netmirror/10457} -> PackageSetting{fedacd4 com.srgian.app/10466} BLOCKED
+02-25 22:44:15.873  1867  2655 I AppsFilter: interaction: PackageSetting{f0d1102 com.oem.euiccpartnerapp/10230} -> PackageSetting{fedacd4 com.srgian.app/10466} BLOCKED
+02-25 22:44:15.873  1867  2655 I AppsFilter: interaction: PackageSetting{d4b0a13 com.example.srgian1/10464} -> PackageSetting{fedacd4 com.srgian.app/10466} BLOCKED
+02-25 22:44:15.876  1867  2084 W PackageManager: Missing required system package: com.snapchat.android, but found with extended search.
+02-25 22:44:15.876  1867  2324 I PowerHalWrapper: amsBoostNotify pid:16366,activity:com.android.launcher3.CustomizationPanelLauncher, package:com.motorola.launcher3, mProcessCreatePackcom.srgian.app 
+02-25 22:44:15.876  1867  2324 I PowerHalWrapper: state: 0 
+02-25 22:44:15.876 16366 16366 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=1896, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.srgian.app/.MainActivity }
+02-25 22:44:15.877  1867  2324 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher pid=16366 activityId:259214450 state:0
+02-25 22:44:15.878 26434 26434 I Monkey  : ## Network stats: elapsed time=47ms (0ms mobile, 0ms wifi, 47ms not connected)
+02-25 22:44:15.878  1867  2324 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher pid=16366 state:259214450
+02-25 22:44:15.878  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.motorola.launcher3, act:com.android.launcher3.CustomizationPanelLauncher, state:0, pid:16366, uid:10280, fps:-1
+02-25 22:44:15.878  1160  1160 D Zygote  : Forked child process 26455
+02-25 22:44:15.878 26434 26434 I app_process: System.exit called, status: 0
+02-25 22:44:15.878 26434 26434 I AndroidRuntime: VM exiting with result code 0.
+02-25 22:44:15.880  1867  2324 I PowerHalWrapper: amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:true 
+02-25 22:44:15.880  1867  1897 I ActivityManager: Killing 24727:com.google.android.as.oss/u0a210 (adj 999, setSvc -10000): empty #31
+02-25 22:44:15.881  1867  1897 I ActivityManager: Killing 24431:com.marutisuzuki.rewards/u0a408 (adj 999, setSvc -10000): empty #32
+02-25 22:44:15.882  1310  1382 I BufferQueueDebug: [f3c6579 Splash Screen com.srgian.app#4952](this:0xb4000074a6d64020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.882  1867  1897 W ProcessStats: Tracking association SourceState{699eb08 system/1000 BFgs #219605} whose proc state 4 is better than process ProcessState{49ccf2a com.motorola.livewallpaper3/10284 pkg=com.motorola.livewallpaper3} proc state 5 (2 skipped)
+02-25 22:44:15.884  1867  1906 I ActivityManager: Start proc 26455:com.srgian.app/u0a466 for next-top-activity {com.srgian.app/com.srgian.app.MainActivity}
+02-25 22:44:15.893  1867  2656 D CoreBackPreview: Window{f3c6579 u0 Splash Screen com.srgian.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5ab3317, mPriority=0, mIsAnimationCallback=false}
+02-25 22:44:15.895  1310  1382 I BufferQueueDebug: [Splash Screen com.srgian.app#4953](this:0xb4000074a6d8a020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.896  1867  1904 D addPss  : tracker=ProcessState{1fa0fca com.motorola.launcher3/10280 pkg=com.motorola.launcher3}
+02-25 22:44:15.897 26455 26455 I com.srgian.app: Late-enabling -Xcheck:jni
+02-25 22:44:15.900  1310  1310 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+02-25 22:44:15.900  2325  2404 D BufferQueueConsumer: [](id:91500000166,api:0,p:-1,c:2325) connect: controlledByApp=false
+02-25 22:44:15.900  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges changing active mode from 3(30.00 Hz:0) to 0(120.00 Hz:0) for display 0
+02-25 22:44:15.900  1195  1680 I hwcomposer: [HWC] (0) displaySetActiveConfig config:0  
+02-25 22:44:15.900  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges active mode changed to 0(120.00 Hz) for display 0. mBrightnessDimingCnt=0
+02-25 22:44:15.900  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.900  2325  2404 D BLASTBufferQueue: [VRI[app]#350](f:0,a:0) constructor()
+02-25 22:44:15.900  2325  2404 D BLASTBufferQueue: [VRI[app]#350](f:0,a:0) update width=1080 height=2400 format=-3 mTransformHint=0
+02-25 22:44:15.902  1867  1904 D addPss  : tracker=ProcessState{8661ae3 com.android.settings/1000 pkg=com.android.settings}
+02-25 22:44:15.906  1867  1904 D addPss  : tracker=ProcessState{619c37e com.google.android.youtube/10258 pkg=com.google.android.youtube}
+02-25 22:44:15.910  1867  1904 D addPss  : tracker=ProcessState{ada75a6 org.telegram.messenger/10367 pkg=org.telegram.messenger}
+02-25 22:44:15.912  2325  2434 D BLASTBufferQueue: [VRI[app]#350](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=48405658401345(auto) mPendingTransactions.size=0 graphicBufferId=9985798978442 transform=0
+02-25 22:44:15.915  1867  1904 D addPss  : tracker=ProcessState{7c114d9 com.android.chrome/10232 pkg=com.android.chrome}
+02-25 22:44:15.916  1310  1382 I BufferQueueDebug: [Transition Root: Task=1896#4954](this:0xb4000074a6e1d020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.919  1867  1904 D addPss  : tracker=ProcessState{a2afd56 com.motorola.freeform/10285 pkg=com.motorola.freeform}
+02-25 22:44:15.920  2325  7829 V WindowManagerShell: onTransitionReady(transaction=8018704004695)
+02-25 22:44:15.921  1867  1894 V WindowManager: Sent Transition (#341) createdAt=02-25 22:44:15.835 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=1896 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.srgian.app/.MainActivity } baseActivity=ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} topActivity=ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} origActivity=null realActivity=ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} numActivities=1 lastActiveTime=521312350 supportsMultiWindow=true supportsGlobalFreeform=true resizeMode=1 isResizeable=true isAppLocked=false isShowDecorCaptionWindowRequest=false canKillAndRestart=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{RemoteToken{cbefc7a Task{73ce91a #1896 type=standard A=10466:com.srgian.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 117 - 0, 0) topActivityInfo=ActivityInfo{e9adc2b com.srgian.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2400 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 341 }
+02-25 22:44:15.921  1867  1894 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+02-25 22:44:15.921  1310  1382 I BufferQueueDebug: [Surface(name=4d292d8 StatusBar)/@0x869a7ae - animation-leash of insets_animation#4955](this:0xb4000074a6f21020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.922  1867  1894 V WindowManager:     info={id=341 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+02-25 22:44:15.922  1867  1894 V WindowManager:         {WCT{RemoteToken{cbefc7a Task{73ce91a #1896 type=standard A=10466:com.srgian.app}}} m=OPEN f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0xe809e9c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},
+02-25 22:44:15.922  1867  1894 V WindowManager:         {WCT{RemoteToken{7aac749 Task{bb7984f #1 type=undefined}}} m=TO_BACK f=SHOW_WALLPAPER pTaskId=-1 leash=Surface(name=Task=1)/@0xe9fb49a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1}
+02-25 22:44:15.922  1867  1894 V WindowManager:     ]}
+02-25 22:44:15.923  2325  2378 V WindowManagerShell: onTransitionReady (#341) android.os.BinderProxy@913c66b: {id=341 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@4c1e4a4} m=OPEN f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0x3a519d1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@510820d} m=TO_BACK f=SHOW_WALLPAPER pTaskId=-1 leash=Surface(name=Task=1)/@0x3cfdc36 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1}]}
+02-25 22:44:15.923  1310  1382 I BufferQueueDebug: [Surface(name=7719a94 NavigationBar0)/@0xaf6c72e - animation-leash of insets_animation#4956](this:0xb4000074a6d4f020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.923  2325  2378 V WindowManagerShell: Playing animation for (#341) android.os.BinderProxy@913c66b@0
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@908ebb6
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@56200b7
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@b7c4024
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@7300d42
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@68bf153
+02-25 22:44:15.924  2325  2378 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@64f3a90
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@2b5bb8e
+02-25 22:44:15.924  2325  2378 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=341 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@4c1e4a4} m=OPEN f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0x3a519d1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@510820d} m=TO_BACK f=SHOW_WALLPAPER pTaskId=-1 leash=Surface(name=Task=1)/@0x3cfdc36 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1}]}
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.motorola.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@e4d75d9, appThread = android.app.IApplicationThread$Stub$Proxy@fb97b9e, debugName = QuickstepLaunchHome }}
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  Delegate animation for (#341) to null
+02-25 22:44:15.924  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@45a4faf
+02-25 22:44:15.924  2325  2378 V WindowManagerShell: start default transition animation, info = {id=341 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@4c1e4a4} m=OPEN f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0x3a519d1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@510820d} m=TO_BACK f=SHOW_WALLPAPER pTaskId=-1 leash=Surface(name=Task=1)/@0x3cfdc36 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1}]}
+02-25 22:44:15.924  2325  2378 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c173fd3 animAttr=0x13 type=OPEN isEntrance=false
+02-25 22:44:15.925  2325  2378 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@58c062f animAttr=0x12 type=OPEN isEntrance=true
+02-25 22:44:15.926  1867  1904 D addPss  : tracker=ProcessState{9ff3a64 com.motorola.dolby.dolbyui/10147 pkg=com.motorola.dolby.dolbyui}
+02-25 22:44:15.926  2325  2378 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@45a4faf
+02-25 22:44:15.929  1867  2655 W UserManagerService: Requested status bar icon for non-badged user 0
+02-25 22:44:15.929 26455 26455 I com.srgian.app: Using CollectorTypeCMC GC.
+02-25 22:44:15.931  1867  2655 I ActivityManager: appDiedLocked: app=ProcessRecord{36df07b 24727:com.google.android.as.oss/u0a210} thread=android.os.BinderProxy@6882534 fromBinderDied=true isKilledByAm=true reason=null
+02-25 22:44:15.931  1867  2655 D RestartModeController: markWaitRestartAppIsSuicided null processName=com.google.android.as.oss
+02-25 22:44:15.932  1160  1160 I Zygote  : Process 24727 exited due to signal 9 (Killed)
+02-25 22:44:15.932  1867  1907 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_10210/pid_24727
+02-25 22:44:15.932  1867  1895 D DisplayManagerService: Drop pending events for gone uid 10210
+02-25 22:44:15.932  1867  1907 W libprocessgroup: RemoveCgroup: /dev/memcg/apps/uid_10210/pid_24727 does not exist.
+02-25 22:44:15.932  1310  1310 I PowerHalWrapper: updateFps(): 120
+02-25 22:44:15.933  1867  2324 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.google.android.as.oss/com.google.android.as.oss pid=24727 activityId:24727 state:3
+02-25 22:44:15.934  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges changing active mode from 0(120.00 Hz:0) to 0(120.00 Hz:0) for display 0
+02-25 22:44:15.934  1310  1382 I BufferQueueDebug: [1447bc5 ActivityRecordInputSink com.srgian.app/.MainActivity#4957](this:0xb4000074a6d52820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:15.934  1310  1310 I PowerHalWrapper: updateFps(): 120
+02-25 22:44:15.934  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.934  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.google.android.as.oss, act:com.google.android.as.oss, state:3, pid:24727, uid:10210, fps:-1
+02-25 22:44:15.934  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.google.android.as.oss, pid:24727, STATE_DEAD
+02-25 22:44:15.934  1249  1311 D RilUtility: notify_rild_crash_pid_set certPid:-1, crash:24727, scn:0x0
+02-25 22:44:15.934  1867  1904 D addPss  : tracker=ProcessState{68e27a3 com.motorola.moto/10197 pkg=com.motorola.moto}
+02-25 22:44:15.934  1867  2324 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.google.android.as.oss/com.google.android.as.oss pid=24727 state:24727
+02-25 22:44:15.935 23569 23574 I adbd    : jdwp connection from 26455
+02-25 22:44:15.938  1867  1904 D addPss  : tracker=ProcessState{41def4d com.motorola.personalize/10299 pkg=com.motorola.personalize}
+02-25 22:44:15.940  1867  2655 D ActivityTaskManager: handleAppDied: uid=10210,diedCount=2,lastDiedTime=42269018,forceStopUids=false
+02-25 22:44:15.942  1867  1904 D addPss  : tracker=ProcessState{eabe27f com.motorola.securityhub/10291 pkg=com.motorola.securityhub}
+02-25 22:44:15.943  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=7719a94 NavigationBar0)/@0xaf6c72e - animation-leash of insets_animation#4943, layerId=4943, parentId=0
+02-25 22:44:15.943  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=4d292d8 StatusBar)/@0x869a7ae - animation-leash of insets_animation#4949, layerId=4949, parentId=0
+02-25 22:44:15.943  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.948 26455 26455 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+02-25 22:44:15.956  1310  1310 I BufferQueueProducer: [NavigationBar0#4804](this:0xb4000074a6f24820,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=0.01 dur=2053015.07 max=2052759.88 min=9.55
+02-25 22:44:15.956  1310  1310 I BufferQueueProducer: [StatusBar#86](this:0xb4000074a68fb820,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=0.14 dur=7180.65 max=7180.65 min=7180.65
+02-25 22:44:15.956  1310  1310 I BufferQueueDebug: [Surface(name=4d292d8 StatusBar)/@0x869a7ae - animation-leash of insets_animation#4949](this:0xb4000074a6b85820,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:15.957  1310  1310 I BufferQueueDebug: [Surface(name=7719a94 NavigationBar0)/@0xaf6c72e - animation-leash of insets_animation#4943](this:0xb4000074a6d35020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:15.957  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.965  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.969 16467 16467 I bqwu    : onPause
+02-25 22:44:15.969  1867  2655 D CompatChangeReporter: Compat change id reported: 324203798; UID 10466; state: ENABLED
+02-25 22:44:15.972  1867  2655 D ActivityTaskManager: sendShowDecorCaptionWindow Task is not organized Task{ffaeb2b #1824 type=undefined I=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher}
+02-25 22:44:15.972  1160  1160 I Zygote  : Process 24431 exited due to signal 9 (Killed)
+02-25 22:44:15.973  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.973  1867  1907 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_10408/pid_24431
+02-25 22:44:15.974  1867  1907 W libprocessgroup: RemoveCgroup: /dev/memcg/apps/uid_10408/pid_24431 does not exist.
+02-25 22:44:15.975  1867  2324 I PowerHalWrapper: amsBoostNotify pid:26455,activity:com.srgian.app.MainActivity, package:com.srgian.app, mProcessCreatePackcom.srgian.app 
+02-25 22:44:15.975  1867  2324 I PowerHalWrapper: state: 1 
+02-25 22:44:15.976  1867  1891 I ActivityManager: appDiedLocked: app=ProcessRecord{2197be6 24431:com.marutisuzuki.rewards/u0a408} thread=android.os.BinderProxy@329f8ff fromBinderDied=true isKilledByAm=true reason=null
+02-25 22:44:15.977  1867  2324 I ScnModule: [GameDetection] packname: com.srgian.app, apkSize: 14159116. 
+02-25 22:44:15.977  1867  2324 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.srgian.app/com.srgian.app.MainActivity pid=26455 activityId:24597052 state:1
+02-25 22:44:15.977  3412  3412 D GameMode: onStartedActivityChange: componnent: ComponentInfo{com.srgian.app/com.srgian.app.MainActivity} entered launcher screen? true
+02-25 22:44:15.978  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.srgian.app, act:com.srgian.app.MainActivity, state:1, pid:26455, uid:10466, fps:-1
+02-25 22:44:15.978  1249  1311 I libPowerHal: [perfNotifyAppState] foreground:com.srgian.app, pid:26455, uid:10466
+02-25 22:44:15.978  1249  1311 I UxUtility: notifyForegroundApp pack:com.srgian.app, uid:10466
+02-25 22:44:15.978  1249  1311 I TouchUtility: notifyAppState error = NULL
+02-25 22:44:15.979  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:15.979  1249  1257 I mtkpower@impl: [notifyAppState] pc:1, com.motorola.launcher3 => com.srgian.app
+02-25 22:44:15.979  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:15.980  1867  2324 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.srgian.app/com.srgian.app.MainActivity pid=26455 state:24597052
+02-25 22:44:15.981  1867  2324 I PowerHalWrapper: amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:true 
+02-25 22:44:15.982  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.984  1867  1891 D RestartModeController: markWaitRestartAppIsSuicided null processName=com.marutisuzuki.rewards
+02-25 22:44:15.985  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:15.985  1867  1891 D ActivityTaskManager: handleAppDied: uid=10408,diedCount=1,lastDiedTime=42304040,forceStopUids=false
+02-25 22:44:15.986  1867  1895 D DisplayManagerService: Drop pending events for gone uid 10408
+02-25 22:44:15.986  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:15.987  1867  2324 I ScnModule: [GameDetection] packname: com.marutisuzuki.rewards, apkSize: 31336254. 
+02-25 22:44:15.987  1867  2324 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.marutisuzuki.rewards/com.marutisuzuki.rewards pid=24431 activityId:24431 state:3
+02-25 22:44:15.988  1867  2324 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.marutisuzuki.rewards/com.marutisuzuki.rewards pid=24431 state:24431
+02-25 22:44:15.988  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.marutisuzuki.rewards, act:com.marutisuzuki.rewards, state:3, pid:24431, uid:10408, fps:-1
+02-25 22:44:15.989  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.marutisuzuki.rewards, pid:24431, STATE_DEAD
+02-25 22:44:15.989  1249  1311 D RilUtility: notify_rild_crash_pid_set certPid:-1, crash:24431, scn:0x0
+02-25 22:44:15.989  3412  3412 D GameMode: exiting game mode
+02-25 22:44:15.990  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.994  1310  2889 I SurfaceFlinger: setDesiredDisplayModeSpecs: calling_process=system_server
+02-25 22:44:15.996  3412  3412 D GameMode: isFeatureSupported: true
+02-25 22:44:15.998  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:15.998  3412  3412 D GameMode: isFeatureSupported: true
+02-25 22:44:16.001  2532  2532 D GameModeDetector: notifyGameModeStatusValue, value=false
+02-25 22:44:16.001  2532  2532 D DaxService: sendGameModeIntent, state=false
+02-25 22:44:16.002  3412  3412 D GameMode: isFeatureSupported: true
+02-25 22:44:16.005  1867  1905 D ActivityManager: unfreezing ProcessRecord{d32d221 25783:com.motorola.dolby.dolbyui/u0a147}, reason = unfreezeTemporarily, adj = 945, adjType = cch-empty, adjSource = null
+02-25 22:44:16.005  1310  1310 I SurfaceFlinger: setDesiredDisplayModeSpecs: policy={defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+02-25 22:44:16.005  1310  1310 D SurfaceFlinger: setDesiredDisplayModeSpecs[30~120]: by process 1867 uid 1000 for display 0
+02-25 22:44:16.005  1310  1310 D RefreshRateSelector: constructAvailableRefreshRates: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr} 
+02-25 22:44:16.005  1310  1310 D RefreshRateSelector: primary render rates: {fps=30.00 Hz, modePtr={id=3, vsyncRate=30.00 Hz, peakRefreshRate=30.00 Hz}} {fps=40.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} {fps=45.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=60.00 Hz, modePtr={id=2, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}} , isVrrDevice? 0
+02-25 22:44:16.005  1310  1310 D RefreshRateSelector: app request render rates: {fps=30.00 Hz, modePtr={id=3, vsyncRate=30.00 Hz, peakRefreshRate=30.00 Hz}} {fps=40.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} {fps=45.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=60.00 Hz, modePtr={id=2, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}} {fps=90.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=120.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} , isVrrDevice? 0
+02-25 22:44:16.005  1310  1310 I RefreshRateSelector: constructAvailableRefreshRates: Found m90HzRefreshRateModeOpt at index 1
+02-25 22:44:16.005  1310  1310 I RefreshRateSelector: constructAvailableRefreshRates: Found m60HzRefreshRateModeOpt at index 2
+02-25 22:44:16.005  1310  1310 D RefreshRateSelector: Special render rates: 
+02-25 22:44:16.005  1310  1310 D RefreshRateSelector: [90:120:0]: mTouchBoostRefreshRateAvailable=0, mScrollBoostRefreshRateAvailable=0, mTouchOnBlankNotBoostRefreshRateAvailable=0
+02-25 22:44:16.005  1310  1310 I RefreshRateSelector: Display 0 policy changed
+02-25 22:44:16.005  1310  1310 I RefreshRateSelector: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+02-25 22:44:16.005  1310  1310 I RefreshRateSelector: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+02-25 22:44:16.005  1310  1310 I RefreshRateSelector: 49 mode changes were performed under the previous policy
+02-25 22:44:16.005  1310  1310 D SurfaceFlinger: Setting desired display mode specs: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr} for display 0
+02-25 22:44:16.005  1310  1310 I SurfaceFlinger: Switching to Scheduler preferred mode 2 (60.00 Hz) for display 0
+02-25 22:44:16.005  1310  1310 D DisplayModeController: setDesiredMode 0 {mode={fps=60.00 Hz, modePtr={id=2, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}}, emitEvent=true, force=false}
+02-25 22:44:16.006  1310  1310 D Scheduler: MtkOverrideDuration: update vsync 60
+02-25 22:44:16.006  1310  1310 D Scheduler: MtkOverrideDuration: reset override duration
+02-25 22:44:16.006  1310  1310 I PowerHalWrapper: updateFps(): 60
+02-25 22:44:16.007  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges changing active mode from 0(120.00 Hz:0) to 2(60.00 Hz:0) for display 0
+02-25 22:44:16.007  1195  1680 I hwcomposer: [HWC] (0) displaySetActiveConfig config:2  
+02-25 22:44:16.007  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges active mode changed to 2(60.00 Hz) for display 0. mBrightnessDimingCnt=0
+02-25 22:44:16.007  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.008  1867  1905 D ActivityManager: sync unfroze 25783 com.motorola.dolby.dolbyui for 3
+02-25 22:44:16.014  1310  1310 I PowerHalWrapper: updateFps(): 60
+02-25 22:44:16.015  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges changing active mode from 2(60.00 Hz:0) to 2(60.00 Hz:0) for display 0
+02-25 22:44:16.015  1310  1310 I PowerHalWrapper: updateFps(): 60
+02-25 22:44:16.015  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.015  1867  1897 I DisplayDeviceRepository: Display device changed render timings: "Built-in Screen", renderFrameRate=60.000004, presentationDeadlineNanos=28600000, appVsyncOffsetNanos=8400000
+02-25 22:44:16.010 26455 26455 W re-initialized>: type=1400 audit(0.0:30685): avc:  granted  { execute } for  path="/data/data/com.srgian.app/code_cache/startup_agents/f943a550-agent.so" dev="dm-52" ino=817236 scontext=u:r:untrusted_app:s0:c210,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c210,c257,c512,c768 tclass=file app=com.srgian.app
+02-25 22:44:16.018  1867  1925 D BrightnessThermalClamper: Thermal status observer already started
+02-25 22:44:16.018  1867  2229 D AudioSystem: +setParameters(): screen_state=on 
+02-25 22:44:16.019  1187  4898 D AudioALSAHardware: +setParameters(): screen_state=on
+02-25 22:44:16.020  1867  1897 D DisplayManagerService: Ignore redundant display event 0/2 to 10234/3267
+02-25 22:44:16.020  1187  4898 D AudioALSAStreamOut: +setScreenState(), flag 2, mode 1
+02-25 22:44:16.020  1187  4898 D AudioALSAStreamOut: +setScreenState(), flag 8, mode 1
+02-25 22:44:16.020  1187  4898 D AudioALSAStreamOut: +setScreenState(), flag 4, mode 1
+02-25 22:44:16.020  1187  4898 D AudioALSAStreamOut: +setScreenState(), flag 32768, mode 1
+02-25 22:44:16.020  1187  4898 D AudioALSAStreamOut: +setScreenState(), flag 65536, mode 1
+02-25 22:44:16.020  1187  4898 D AudioALSAHardware: -setParameters(): screen_state=on
+02-25 22:44:16.022  1187  2664 W BTAudioHw: adev_set_parameterserror paremeter : : ParamsMap=[key: 'screen_state' value: 'on'
+02-25 22:44:16.022  1187  2664 W BTAudioHw: ]
+02-25 22:44:16.022  1867  1897 D DisplayManagerService: Ignore redundant display event 0/2 to 10065/25278
+02-25 22:44:16.023 26455 26455 D nativeloader: Load /data/user/0/com.srgian.app/code_cache/startup_agents/f943a550-agent.so using system ns (caller=<unknown>): ok
+02-25 22:44:16.023 26455 26455 V studio.deploy: Startup agent attached to VM
+02-25 22:44:16.024 26455 26455 V studio.deploy: No existing instrumentation found. Loading instrumentation from instruments-76719913.jar
+02-25 22:44:16.025  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.026 14622 15491 D MCLOG   : [BrightnessTrigger] onDisplayChanged displayId = 0
+02-25 22:44:16.028 14622 15491 D MCLOG   : [BrightnessManager] displayId = 0 brightness = 0.285155 nit = 131.48451 level = br2
+02-25 22:44:16.029 25783 25803 D MotoDolbyUI: getDeviceType, active device is 0x2
+02-25 22:44:16.031 26455 26455 W com.srgian.app: hiddenapi: DexFile /data/data/com.srgian.app/code_cache/.studio/instruments-76719913.jar is in boot class path but is not in a known location
+02-25 22:44:16.032 25783 25803 D MotoDolbyUI: getDeviceType, active device is 0x2
+02-25 22:44:16.038 26455 26455 V studio.deploy: Applying transforms with cached classes
+02-25 22:44:16.038  2532  2665 I AudioEffect: getParameter: param: 5, param2: -1
+02-25 22:44:16.039  1187 22838 I EffectsFactory: Effect_Command(): self = 0xb4000074aa433460, cmdCode = 8
+02-25 22:44:16.039  1187 22838 D DlbDapEffectContext: DapEffectContext[0xb4000074b00ac300] getDapParameter() outval size = 12, ret = 0
+02-25 22:44:16.040  2532  2665 I AudioEffect: getParameter: param: 167772165, param2: -1
+02-25 22:44:16.040  1187 22838 I EffectsFactory: Effect_Command(): self = 0xb4000074aa433460, cmdCode = 8
+02-25 22:44:16.040  1187 22838 D DlbDapEffectContext: DapEffectContext[0xb4000074b00ac300] getDapParameter() outval size = 12, ret = 0
+02-25 22:44:16.041  2532  2665 D DolbyAudioEffectHelper: getDolbyStatus enabled=true profile=0
+02-25 22:44:16.041  2532  2665 D DolbyProvider: true, profile=0
+02-25 22:44:16.042  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.051  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.070  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.087  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.103  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.119  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.136  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.152  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.169  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.173 26455 26455 W com.srgian.app: Redefining intrinsic method java.lang.Thread java.lang.Thread.currentThread(). This may cause the unexpected use of the original definition of java.lang.Thread java.lang.Thread.currentThread()in methods that have already been compiled.
+02-25 22:44:16.173 26455 26455 W com.srgian.app: Redefining intrinsic method boolean java.lang.Thread.interrupted(). This may cause the unexpected use of the original definition of boolean java.lang.Thread.interrupted()in methods that have already been compiled.
+02-25 22:44:16.175 26455 26455 I studio.deploy: Registering DispatchJNI
+02-25 22:44:16.175 26455 26455 I studio.deploy: Found com/android/tools/deploy/interpreter/JNI
+02-25 22:44:16.186  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.202  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.219  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.223  2325  2378 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#341) android.os.BinderProxy@913c66b@0
+02-25 22:44:16.224  1867  1894 V WindowManager: Finish Transition (#341): created at 02-25 22:44:15.835 collect-started=0.096ms request-sent=18.804ms started=23.306ms ready=79.054ms sent=83.028ms finished=388.412ms
+02-25 22:44:16.226 16467 16467 D VRI[CustomizationPanelLauncher]: visibilityChanged oldVisibility=true newVisibility=false
+02-25 22:44:16.226 16366 16366 D VRI[CustomizationPanelLauncher]: visibilityChanged oldVisibility=true newVisibility=false
+02-25 22:44:16.227  2325  2378 V WindowManagerShell: Track 0 became idle
+02-25 22:44:16.227  2325  2378 V WindowManagerShell: All active transition animations finished
+02-25 22:44:16.227  1867  4585 W UserManagerService: Requested status bar icon for non-badged user 0
+02-25 22:44:16.228  1867  2329 W UserManagerService: Requested status bar icon for non-badged user 0
+02-25 22:44:16.235  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Transition Root: Task=1896#4954, layerId=4954, parentId=0
+02-25 22:44:16.236  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.236 27812 27849 D Surface : Surface::disconnect
+02-25 22:44:16.239 16467 24385 D Surface : Surface::disconnect
+02-25 22:44:16.241 16366 16416 D Surface : Surface::disconnect
+02-25 22:44:16.247 16366 16366 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#16](f:0,a:1) destructor()
+02-25 22:44:16.247 16366 16366 D BufferQueueConsumer: [com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921(BLAST Consumer)pid:16366](id:3fee00000032,api:0,p:-1,c:16366) disconnect
+02-25 22:44:16.249  2325  2378 D WindowManagerShell: onKeepClearAreasChanged: restricted={}, unrestricted={}
+02-25 22:44:16.249 16467 16467 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#17](f:0,a:1) destructor()
+02-25 22:44:16.249 16467 16467 D BufferQueueConsumer: [com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4920(BLAST Consumer)pid:16467](id:405300000011,api:0,p:-1,c:16467) disconnect
+02-25 22:44:16.253  1310  1310 I BufferQueueDebug: [Transition Root: Task=1896#4954](this:0xb4000074a6e1d020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:16.254  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.269  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.284  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.335  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.351  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.368  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.370  1867  2010 D BatteryService: uevent={POWER_SUPPLY_VOLTAGE_NOW=4077000, POWER_SUPPLY_VBUS_PRESENT=true, POWER_SUPPLY_TYPE=Battery, POWER_SUPPLY_HEALTH=Good, POWER_SUPPLY_TECHNOLOGY=Li-ion, POWER_SUPPLY_CHARGE_FULL_DESIGN=5972000, POWER_SUPPLY_CONSTANT_CHARGE_VOLTAGE=4300, SEQNUM=80526, POWER_SUPPLY_STATUS=Charging, POWER_SUPPLY_CYCLE_COUNT=450, POWER_SUPPLY_CAPACITY=72, DEVPATH=/devices/platform/11b20000.i2c/i2c-5/5-0034/11b20000.i2c:mt6375@34:mtk_gauge/power_supply/battery, POWER_SUPPLY_CHARGE_RATE=Normal, POWER_SUPPLY_CURRENT_AVG=347100, POWER_SUPPLY_CAPACITY_LEVEL=Normal, POWER_SUPPLY_CURRENT_NOW=-329200, POWER_SUPPLY_PRESENT=1, POWER_SUPPLY_POWER_WATT=2, POWER_SUPPLY_CHARGE_FULL=6072500, POWER_SUPPLY_TIME_TO_FULL_NOW=33110, SUBSYSTEM=power_supply, POWER_SUPPLY_TEMP=260, ACTION=change, POWER_SUPPLY_AGE=93, POWER_SUPPLY_NAME=battery, POWER_SUPPLY_LPD_PRESENT=false, POWER_SUPPLY_CHARGE_COUNTER=4372200}
+02-25 22:44:16.370  1867  2010 D BatteryService: uevent={POWER_SUPPLY_VOLTAGE_NOW=4077000, POWER_SUPPLY_VBUS_PRESENT=true, POWER_SUPPLY_TYPE=Battery, POWER_SUPPLY_HEALTH=Good, POWER_SUPPLY_TECHNOLOGY=Li-ion, POWER_SUPPLY_CHARGE_FULL_DESIGN=5972000, POWER_SUPPLY_CONSTANT_CHARGE_VOLTAGE=4300, SEQNUM=80526, POWER_SUPPLY_STATUS=Charging, POWER_SUPPLY_CYCLE_COUNT=450, POWER_SUPPLY_CAPACITY=72, DEVPATH=/devices/platform/11b20000.i2c/i2c-5/5-0034/11b20000.i2c:mt6375@34:mtk_gauge/power_supply/battery, POWER_SUPPLY_CHARGE_RATE=Normal, POWER_SUPPLY_CURRENT_AVG=347100, POWER_SUPPLY_CAPACITY_LEVEL=Normal, POWER_SUPPLY_CURRENT_NOW=-329200, POWER_SUPPLY_PRESENT=1, POWER_SUPPLY_POWER_WATT=2, POWER_SUPPLY_CHARGE_FULL=6072500, POWER_SUPPLY_TIME_TO_FULL_NOW=33110, SUBSYSTEM=power_supply, POWER_SUPPLY_TEMP=260, ACTION=change, POWER_SUPPLY_AGE=93, POWER_SUPPLY_NAME=battery, POWER_SUPPLY_LPD_PRESENT=false, POWER_SUPPLY_CHARGE_COUNTER=4372200}
+02-25 22:44:16.378  1867  1867 V UiModeManager: updateLocked: null action, mDockState=0, category=null
+02-25 22:44:16.378  1867  1867 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mNightMode=com.android.server.UiModeManagerService$1@fbaa213; mNightModeCustomType=-1; uiMode=33
+02-25 22:44:16.378  2325  3690 D PowerUI : can't show warning due to - plugged: true status unknown: false
+02-25 22:44:16.379  2325  3719 D PowerUI : can't show warning due to - plugged: true status unknown: false
+02-25 22:44:16.380  1867  1867 V UiModeManager: updateLocked: null action, mDockState=0, category=null
+02-25 22:44:16.380  1867  1867 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mNightMode=com.android.server.UiModeManagerService$1@fbaa213; mNightModeCustomType=-1; uiMode=33
+02-25 22:44:16.384  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.396  2325  3121 D PowerUI : can't show warning due to - plugged: true status unknown: false
+02-25 22:44:16.397  1867  1867 V UiModeManager: updateLocked: null action, mDockState=0, category=null
+02-25 22:44:16.397  1867  1867 D UiModeManager: updateConfigurationLocked: mDockState=0; mCarMode=false; mNightMode=com.android.server.UiModeManagerService$1@fbaa213; mNightModeCustomType=-1; uiMode=33
+02-25 22:44:16.401  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.418  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.434  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.451  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.467  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.484  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.501  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.516 26455 26455 D nativeloader: Configuring clns-7 for other apk /data/app/~~obXBnf7cZwMFdR2V1ehpXw==/com.srgian.app-seJKVfygmF-NZ96w4YgWLw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~obXBnf7cZwMFdR2V1ehpXw==/com.srgian.app-seJKVfygmF-NZ96w4YgWLw==/lib/arm64:/data/app/~~obXBnf7cZwMFdR2V1ehpXw==/com.srgian.app-seJKVfygmF-NZ96w4YgWLw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.srgian.app
+02-25 22:44:16.517 26455 26455 D CompatChangeReporter: Compat change id reported: 202956589; UID 10466; state: ENABLED
+02-25 22:44:16.517  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.528 26455 26455 V GraphicsEnvironment: Currently set values for:
+02-25 22:44:16.528 26455 26455 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+02-25 22:44:16.529 26455 26455 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+02-25 22:44:16.529 26455 26455 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+02-25 22:44:16.529 26455 26455 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+02-25 22:44:16.534  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.551  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.551 26455 26455 D CompatChangeReporter: Compat change id reported: 279646685; UID 10466; state: ENABLED
+02-25 22:44:16.559 26455 26455 I Typeface: updateThemeFont new=Rookery-Regular;old=sans-serif;new=Rookery-Stacked;old=
+02-25 22:44:16.559  1867  4585 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10466. pid: 26455
+02-25 22:44:16.567  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.568 26455 26478 D libMEOW : meow new tls: 0xb4000076c3689540
+02-25 22:44:16.568 26455 26478 D libMEOW : meow reload base cfg path: na
+02-25 22:44:16.568 26455 26478 D libMEOW : meow reload overlay cfg path: na
+02-25 22:44:16.568 26455 26478 W QT      : qt_process_init() called
+02-25 22:44:16.569 26455 26478 E QT      : [QT]file does not exist
+02-25 22:44:16.569 26455 26478 W QT      : Support!!
+02-25 22:44:16.571 26455 26478 E QT      : [QT]file does not exist
+02-25 22:44:16.571 26455 26478 D libMEOW : applied 1 plugins for [com.srgian.app]:
+02-25 22:44:16.571 26455 26478 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb4000076cd2e2140
+02-25 22:44:16.572 26455 26478 D libMEOW : rebuild call chain: 0xb4000076c3698c80
+02-25 22:44:16.572 26455 26478 D libMEOW : meow delete tls: 0xb4000076c3689540
+02-25 22:44:16.584  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.601  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.617  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.634  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.650  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.655 26455 26455 W System.err: SLF4J(W): No SLF4J providers were found.
+02-25 22:44:16.655 26455 26455 W System.err: SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+02-25 22:44:16.655 26455 26455 W System.err: SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+02-25 22:44:16.667  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.683  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.700  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.717  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.733  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.750  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.766  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.779  2300  2300 D android.hardware.wifi@1.0-service-lazy: WifiRequest::create vendor command to iface 37, vendor_id=0x1a11, subcmd=0x0002, res=0
+02-25 22:44:16.779  2300  2300 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+02-25 22:44:16.779  2300  2300 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+02-25 22:44:16.779  2300  2300 I WifiHAL : feature_set=0x8488141a
+02-25 22:44:16.781  1867  2098 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+02-25 22:44:16.783  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.784  1867  2105 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 2]
+02-25 22:44:16.799  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.816  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.833  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.847  1249  1275 I libPerfCtl: xgfGetFPS pid:2325 fps:77
+02-25 22:44:16.849  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.853  1310  1310 I BufferQueueProducer: [FramebufferSurface](this:0xb4000074da3806d0,id:-1,api:1,p:1310,c:1310) queueBuffer: fps=58.64 dur=1006.06 max=64.05 min=7.73
+02-25 22:44:16.859  1195  1680 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:58.687668,dur:1005.32,max:66.43,min:8.13  
+02-25 22:44:16.866  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.882  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.899  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.904 26455 26455 D AndroidRuntime: Shutting down VM
+--------- beginning of crash
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: FATAL EXCEPTION: main
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: Process: com.srgian.app, PID: 26455
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: java.lang.NoClassDefFoundError: Failed resolution of: Lio/ktor/client/plugins/HttpTimeout;
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at io.ktor.client.engine.okhttp.OkHttpEngine.<init>(OkHttpEngine.kt:31)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at io.ktor.client.engine.okhttp.OkHttp.create(OkHttp.kt:31)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at io.ktor.client.HttpClientKt.HttpClient(HttpClient.kt:648)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.di.AppModule.provideSupabaseClient(AppModule.kt:30)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.di.AppModule_ProvideSupabaseClientFactory.provideSupabaseClient(AppModule_ProvideSupabaseClientFactory.java:38)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.DaggerSRGianApplication_HiltComponents_SingletonC$SingletonCImpl$SwitchingProvider.get(DaggerSRGianApplication_HiltComponents_SingletonC.java:660)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at dagger.internal.DoubleCheck.getSynchronized(DoubleCheck.java:54)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at dagger.internal.DoubleCheck.get(DoubleCheck.java:45)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.DaggerSRGianApplication_HiltComponents_SingletonC$ActivityCImpl.injectMainActivity2(DaggerSRGianApplication_HiltComponents_SingletonC.java:423)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.DaggerSRGianApplication_HiltComponents_SingletonC$ActivityCImpl.injectMainActivity(DaggerSRGianApplication_HiltComponents_SingletonC.java:394)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.Hilt_MainActivity.inject(Hilt_MainActivity.java:99)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.Hilt_MainActivity$1.onContextAvailable(Hilt_MainActivity.java:46)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at androidx.activity.contextaware.ContextAwareHelper.dispatchOnContextAvailable(ContextAwareHelper.kt:78)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at androidx.activity.ComponentActivity.onCreate(ComponentActivity.kt:327)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.Hilt_MainActivity.onCreate(Hilt_MainActivity.java:63)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.srgian.app.MainActivity.onCreate(MainActivity.kt:32)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9149)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9127)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1526)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4156)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4365)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:112)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2751)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:112)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:268)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:384)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: Caused by: java.lang.ClassNotFoundException: Didn't find class "io.ktor.client.plugins.HttpTimeout" on path: DexPathList[[zip file "/data/app/~~obXBnf7cZwMFdR2V1ehpXw==/com.srgian.app-seJKVfygmF-NZ96w4YgWLw==/base.apk"],nativeLibraryDirectories=[/data/app/~~obXBnf7cZwMFdR2V1ehpXw==/com.srgian.app-seJKVfygmF-NZ96w4YgWLw==/lib/arm64, /data/app/~~obXBnf7cZwMFdR2V1ehpXw==/com.srgian.app-seJKVfygmF-NZ96w4YgWLw==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at dalvik.system.BaseDexClassLoader.findClass(BaseDexClassLoader.java:259)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at java.lang.ClassLoader.loadClass(ClassLoader.java:642)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	at java.lang.ClassLoader.loadClass(ClassLoader.java:578)
+02-25 22:44:16.910 26455 26455 E AndroidRuntime: 	... 33 more
+02-25 22:44:16.914  1867 26480 I DropBoxManagerService: add tag=data_app_crash isTagEnabled=true flags=0x2
+02-25 22:44:16.914  1867  4585 W ActivityTaskManager:   Force finishing activity com.srgian.app/.MainActivity
+02-25 22:44:16.915  2325  2378 V WindowManagerShell: Transition requested (#342): android.os.BinderProxy@133087d TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = null, flags = 16, debugId = 342 }
+02-25 22:44:16.916  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.917 16467 16467 D VRI[CustomizationPanelLauncher]: visibilityChanged oldVisibility=false newVisibility=true
+02-25 22:44:16.918 16366 16366 D VRI[CustomizationPanelLauncher]: visibilityChanged oldVisibility=false newVisibility=true
+02-25 22:44:16.921  1867  1895 I ActivityManager: 10466 handleShowAppErrorUi: shouldThottle=false,showFirstCrash=false,repeating=false,shouldForceShowError=false
+02-25 22:44:16.922 26455 26455 I Process : Sending signal. PID: 26455 SIG: 9
+02-25 22:44:16.933  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.935  1867  2470 I ActivityManager: appDiedLocked: app=ProcessRecord{1f60f41 26455:com.srgian.app/u0a466} thread=android.os.BinderProxy@71c60a0 fromBinderDied=true isKilledByAm=false reason=null
+02-25 22:44:16.935 23569 23569 I adbd    : Remote process closed the socket (on MSG_PEEK)
+02-25 22:44:16.935  1867  2470 I ActivityManager: Process com.srgian.app (pid 26455) has died: fg  TOP 
+02-25 22:44:16.935  1867  2470 D RestartModeController: markWaitRestartAppIsSuicided null processName=com.srgian.app
+02-25 22:44:16.935  1867  1907 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_10466/pid_26455
+02-25 22:44:16.937  1160  1160 I Zygote  : Process 26455 exited due to signal 9 (Killed)
+02-25 22:44:16.937  1867  1895 D DisplayManagerService: Drop pending events for gone uid 10466
+02-25 22:44:16.939  1867  2324 I ScnModule: [GameDetection] packname: com.srgian.app, apkSize: 14159116. 
+02-25 22:44:16.939  1867  2324 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.srgian.app/com.srgian.app pid=26455 activityId:26455 state:3
+02-25 22:44:16.939  1867  2324 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.srgian.app/com.srgian.app pid=26455 state:26455
+02-25 22:44:16.939  1867  1907 W libprocessgroup: RemoveCgroup: /dev/memcg/apps/uid_10466/pid_26455 does not exist.
+02-25 22:44:16.939  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.srgian.app, act:com.srgian.app, state:3, pid:26455, uid:10466, fps:-1
+02-25 22:44:16.939  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.srgian.app, pid:26455, STATE_DEAD
+02-25 22:44:16.939  1249  1311 D RilUtility: notify_rild_crash_pid_set certPid:-1, crash:26455, scn:0x0
+02-25 22:44:16.939 16467 16467 D BufferQueueConsumer: [](id:405300000012,api:0,p:-1,c:16467) connect: controlledByApp=false
+02-25 22:44:16.940 16467 16467 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#18](f:0,a:0) constructor()
+02-25 22:44:16.940 16467 16467 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#18](f:0,a:0) update width=1080 height=2400 format=-2 mTransformHint=0
+02-25 22:44:16.940  1867  2470 D ActivityTaskManager: handleAppDied: uid=10466,diedCount=1,lastDiedTime=45331209,forceStopUids=false
+02-25 22:44:16.940  1867  2105 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+02-25 22:44:16.943  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:16.944  1867  2105 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+02-25 22:44:16.944  1867  2105 D InetDiagMessage: Destroyed live tcp sockets for uids={10466} in 5ms
+02-25 22:44:16.946  1867  1904 W MotoBatteryCareService: uid: 10280 pkgName:com.motorola.launcher3 come to foreground
+02-25 22:44:16.946  1867  2105 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+02-25 22:44:16.948  1867  2105 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+02-25 22:44:16.948  1867  2105 D InetDiagMessage: Destroyed live tcp sockets for uids={20466} in 5ms
+02-25 22:44:16.949  1310  2889 I BufferQueueDebug: [Surface(name=4d292d8 StatusBar)/@0x869a7ae - animation-leash of insets_animation#4958](this:0xb4000074a6b85820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:16.950  1310  1310 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+02-25 22:44:16.950  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.950 16467 24385 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#18](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=48406696839268(auto) mPendingTransactions.size=0 graphicBufferId=70725226463347 transform=0
+02-25 22:44:16.951  1310  1382 I BufferQueueDebug: [Surface(name=7719a94 NavigationBar0)/@0xaf6c72e - animation-leash of insets_animation#4959](this:0xb4000074a6d35020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:16.953 16366 16366 D BufferQueueConsumer: [](id:3fee0000004b,api:0,p:-1,c:16366) connect: controlledByApp=false
+02-25 22:44:16.953 16366 16366 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#17](f:0,a:0) constructor()
+02-25 22:44:16.953 16366 16366 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#17](f:0,a:0) update width=1080 height=2400 format=-2 mTransformHint=0
+02-25 22:44:16.953  1867  1898 D SurfaceComposerClient: Transaction::apply InputWindowCommands.focusRequests timestamp=48406699726883, windowName=5ed5c02 com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher
+02-25 22:44:16.965  1310  1310 D SurfaceFlinger: Focus addInputWindowCommands timestamp=48406699726883, windowName=5ed5c02 com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher
+02-25 22:44:16.966  1310  1310 I BufferQueueProducer: [NavigationBar0#4804](this:0xb4000074a6f24820,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=49.52 dur=1009.70 max=181.89 min=8.23
+02-25 22:44:16.966  1310  1310 I BufferQueueProducer: [com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4920](this:0xb4000074a69eb020,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=0.00 dur=2054101.15 max=2054101.15 min=2054101.15
+02-25 22:44:16.967  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=4d292d8 StatusBar)/@0x869a7ae - animation-leash of insets_animation#4955, layerId=4955, parentId=0
+02-25 22:44:16.967  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=7719a94 NavigationBar0)/@0xaf6c72e - animation-leash of insets_animation#4956, layerId=4956, parentId=0
+02-25 22:44:16.967  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.972 16366 16416 D BLASTBufferQueue: [VRI[CustomizationPanelLauncher]#17](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=48406719166960(auto) mPendingTransactions.size=0 graphicBufferId=70291434766766 transform=0
+02-25 22:44:16.973 16366 16366 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=1824, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher }
+02-25 22:44:16.975 27812 27859 W HWUI    : Surface doesn't have any previously queued frames, nothing to readback from
+02-25 22:44:16.975  1310  1382 I BufferQueueDebug: [Transition Root: Task=1#4960](this:0xb4000074a6e1d020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:16.978  1310  1723 D SurfaceFlinger: updateWinowInfo=1, setFocusedWindow timestamp=48406699726883, windowName=5ed5c02 com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher
+02-25 22:44:16.979  2325  2346 V WindowManagerShell: onTransitionReady(transaction=8018704004715)
+02-25 22:44:16.979  2325  2378 V WindowManagerShell: onTransitionReady (#342) android.os.BinderProxy@133087d: {id=342 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@710d91f} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP pTaskId=-1 leash=Surface(name=Task=1)/@0xdffc3c3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@14e146c} m=CLOSE f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0xf5df440 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{40db596 token=android.os.Binder@b3c5c6c})/@0x4ecaf79 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+02-25 22:44:16.980  2325  2378 V WindowManagerShell: Playing animation for (#342) android.os.BinderProxy@133087d@0
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@908ebb6
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@56200b7
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@b7c4024
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@7300d42
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@68bf153
+02-25 22:44:16.980  2325  2378 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@64f3a90
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@2b5bb8e
+02-25 22:44:16.980  2325  2378 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=342 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@710d91f} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP pTaskId=-1 leash=Surface(name=Task=1)/@0xdffc3c3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@14e146c} m=CLOSE f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0xf5df440 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{40db596 token=android.os.Binder@b3c5c6c})/@0x4ecaf79 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.motorola.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@e4d75d9, appThread = android.app.IApplicationThread$Stub$Proxy@fb97b9e, debugName = QuickstepLaunchHome }}
+02-25 22:44:16.980  2325  2378 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.motorola.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@e4d75d9, appThread = android.app.IApplicationThread$Stub$Proxy@fb97b9e, debugName = QuickstepLaunchHome }}
+02-25 22:44:16.980  2325  2378 V WindowManagerShell:  Delegate animation for (#342) to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@e4d75d9, appThread = android.app.IApplicationThread$Stub$Proxy@fb97b9e, debugName = QuickstepLaunchHome }
+02-25 22:44:16.982 16467 16467 I bqwu    : onResume
+02-25 22:44:16.983  1310  1310 I BufferQueueProducer: [com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921](this:0xb4000074a6a15020,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=1.11 dur=15280.58 max=15072.73 min=8.11
+02-25 22:44:16.983  1310  2889 I BufferQueueDebug: [Surface(name=Task=1)/@0x9882f0c_transition-leash#4961](this:0xb4000074a6d0a020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:16.984  1310  1310 I BufferQueueDebug: [Surface(name=7719a94 NavigationBar0)/@0xaf6c72e - animation-leash of insets_animation#4956](this:0xb4000074a6d4f020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:16.984  1310  1310 I BufferQueueDebug: [Surface(name=4d292d8 StatusBar)/@0x869a7ae - animation-leash of insets_animation#4955](this:0xb4000074a6f21020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:16.985  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:16.985 16366 16366 D StatsLog: LAUNCHER_ONRESUME
+02-25 22:44:16.985  1310  2297 I BufferQueueDebug: [Surface(name=Task=1896)/@0xfb63b5b_transition-leash#4962](this:0xb4000074a6d0d820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:16.988  1310  2297 I BufferQueueDebug: [Surface(name=WallpaperWindowToken{40db596 token=android.os.Binder@b3c5c6c})/@0xa0353a4_transition-leash#4963](this:0xb4000074a6d4f020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:16.990 16366 11112 D LauncherAnimationRunner: onAnimationStart transit : 0
+02-25 22:44:16.991  1867  1894 V WindowManager: Sent Transition (#342) createdAt=02-25 22:44:16.914 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = null, flags = 16, debugId = 342 }
+02-25 22:44:16.991  1867  1894 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+02-25 22:44:16.991  1867  1894 V WindowManager:     info={id=342 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[
+02-25 22:44:16.991  1867  1894 V WindowManager:         {WCT{RemoteToken{7aac749 Task{bb7984f #1 type=undefined}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP pTaskId=-1 leash=Surface(name=Task=1)/@0xe9fb49a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},
+02-25 22:44:16.991  1867  1894 V WindowManager:         {WCT{RemoteToken{cbefc7a Task{73ce91a #1896 type=standard A=10466:com.srgian.app}}} m=CLOSE f=NONE pTaskId=-1 leash=Surface(name=Task=1896)/@0xe809e9c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},
+02-25 22:44:16.991  1867  1894 V WindowManager:         {null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{40db596 token=android.os.Binder@b3c5c6c})/@0x92ce305 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}
+02-25 22:44:16.991  1867  1894 V WindowManager:     ]}
+02-25 22:44:16.993 16366 16366 D createWallpaperOpenAnimations: state : Normal
+02-25 22:44:16.994 16366 16366 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+02-25 22:44:16.994 16366 16366 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(WorkspaceRevealAnim.java:137)
+02-25 22:44:16.994 16366 16366 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(WorkspaceRevealAnim.java:67)
+02-25 22:44:16.994 16366 16366 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(QuickstepTransitionManager.java:1841)
+02-25 22:44:16.995 16366 11112 E FrameEvents: addRelease: Did not find frame.
+02-25 22:44:16.995  1867  1891 W UserManagerService: Requested status bar icon for non-badged user 0
+02-25 22:44:16.997  2325  2378 V WindowManagerShell:  animated by com.android.wm.shell.transition.RemoteTransitionHandler@2b5bb8e
+02-25 22:44:16.997  1867  1904 W MotoBatteryCareService: uid: 10280 pkgName:com.motorola.launcher3 come to foreground
+02-25 22:44:16.997  1249  1258 I mtkpower@impl: [setMode] type:5, enabled:0
+02-25 22:44:16.997  2325  2378 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=true, height=193
+02-25 22:44:16.997  1867  2005 D PowerManagerService: nativeSetPowerMode ret:true mode:5 enabled:false duration ms: 0
+02-25 22:44:16.997  2325  2378 D WindowManagerShell: onKeepClearAreasChanged: restricted={Rect(0, 2037 - 1080, 2350)}, unrestricted={}
+02-25 22:44:16.998  1867  2005 W ActivityTaskManager: Request to remove task ignored for non-existent task 1895
+02-25 22:44:16.998  1867  2324 I PowerHalWrapper: amsBoostStop AMS_BOOST_PACK_SWITCH:false, AMS_BOOST_ACT_SWITCH:false, AMS_BOOST_PROCESS_CREATE:true, AMS_BOOST_PROCESS_CREATE_FOR_GAME:false, AMS_BOOST_HOT_LAUNCH:false 
+02-25 22:44:16.999  1249  1257 I mtkpower@impl: [mtkPowerHint] hint:21, hold:6000, ext:30, ext_hold:30000
+02-25 22:44:16.999  1249  1311 I libPowerHal: [perfLockAcq] idx:3 hdl:34826 hint:21 pid:1249 duration:6000 lock_user:mtkpower@1.0-se => ret_hdl:34826
+02-25 22:44:16.999  1249  1311 I libPowerHal: [perfLockRel] hdl:34825, idx:2
+02-25 22:44:17.000  1249  1311 I libPowerHal: [perfLockAcq] idx:4 hdl:34827 hint:30 pid:1249 duration:30000 lock_user:mtkpower@1.0-se => ret_hdl:34827
+02-25 22:44:17.001  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=2
+02-25 22:44:17.002  1249  1311 I libPowerHal: [PE] MTKPOWER_HINT_EXT_LAUNCH update cmd:2020000, param:31
+02-25 22:44:17.004  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.010  2325  2434 D Surface : Surface::disconnect
+02-25 22:44:17.016  1310  1310 I BufferQueueProducer: [StatusBar#86](this:0xb4000074a68fb820,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=11.32 dur=1060.06 max=913.59 min=7.93
+02-25 22:44:17.018  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.020  1867  1891 W PackageManager: Missing required system package: org.telegram.messenger, but found with extended search.
+02-25 22:44:17.020  1867  1891 W PackageManager: Missing required system package: org.mozilla.firefox, but found with extended search.
+02-25 22:44:17.020  1867  1891 W PackageManager: Missing required system package: net.one97.paytm, but found with extended search.
+02-25 22:44:17.020  1867  1891 W PackageManager: Missing required system package: naukriApp.appModules.login, but found with extended search.
+02-25 22:44:17.020  1867  1891 W PackageManager: Missing required system package: in.workindia.nileshdungarwal.workindiaandroid, but found with extended search.
+02-25 22:44:17.021  1867  1891 W PackageManager: Missing required system package: in.swiggy.android.instamart, but found with extended search.
+02-25 22:44:17.021  1867  1891 W PackageManager: Missing required system package: in.swiggy.android, but found with extended search.
+02-25 22:44:17.021  1867  1891 W PackageManager: Missing required system package: in.startv.hotstar, but found with extended search.
+02-25 22:44:17.021  1867  1891 W PackageManager: Missing required system package: in.nic.up.jansunwai.upjansunwai, but found with extended search.
+02-25 22:44:17.021  1867  1891 W PackageManager: Missing required system package: in.gov.uidai.mAadhaarPlus, but found with extended search.
+02-25 22:44:17.021  1867  1891 W PackageManager: Missing required system package: in.gov.eci.app, but found with extended search.
+02-25 22:44:17.022  2325  2404 D BLASTBufferQueue: [VRI[app]#350](f:0,a:1) destructor()
+02-25 22:44:17.022  2325  2404 D BufferQueueConsumer: [Splash Screen com.srgian.app#4953(BLAST Consumer)pid:2325](id:91500000166,api:0,p:-1,c:2325) disconnect
+02-25 22:44:17.023  1867  1891 W PackageManager: Missing required system package: in.cricketexchange.app.cricketexchange, but found with extended search.
+02-25 22:44:17.024  1867  1891 W PackageManager: Missing required system package: in.amazon.mShop.android.shopping, but found with extended search.
+02-25 22:44:17.024  2325  2404 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@1a9a00c
+02-25 22:44:17.024   851   851 W lowmemorykiller: Failed to open /proc/26455/oom_score_adj; errno=2: process 26455 might have been killed
+02-25 22:44:17.026  1867  2470 W InputManager-JNI: Input channel object 'f3c6579 Splash Screen com.srgian.app (client)' was disposed without first being removed with the input manager!
+02-25 22:44:17.027  1867  1891 W PackageManager: Missing required system package: free.vpn.unblock.proxy.turbovpn.lite, but found with extended search.
+02-25 22:44:17.028  1867  1891 W PackageManager: Missing required system package: com.zip.unzip.zipextractor.raropener.zipfile, but found with extended search.
+02-25 22:44:17.028  1867  1891 W PackageManager: Missing required system package: com.zeptoconsumerapp, but found with extended search.
+02-25 22:44:17.028  1867  1891 W PackageManager: Missing required system package: com.whereismytrain.android, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.whatsapp.w4b, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.whatsapp, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.tripledot.solitaire, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.testbook.tbapp, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.swishme.moto, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.srgian.app, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.sonyliv, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.snapmint.customerapp, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.shopify.mobile, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.ril.ajio, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.rgvikramjeet, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.rarlab.rar, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.rapido.passenger, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.phonepe.app, but found with extended search.
+02-25 22:44:17.029  1867  1891 W PackageManager: Missing required system package: com.openai.chatgpt, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.niksoftware.snapseed, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.myntra.android, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.myairtelapp, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.mxtech.videoplayer.ad, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.multi.atoms.multi, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.mm.android.direct.g_CMOB_XU, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.microsoft.office.word, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.meesho.supply, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.marutisuzuki.rewards, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.linkedin.android, but found with extended search.
+02-25 22:44:17.030  1867  2083 I ImeTracker: com.motorola.launcher3:d9da14d9: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.lgeha.nuts, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.lenskart.app, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.jio.media.ondemand, but found with extended search.
+02-25 22:44:17.030  1867  2083 I ImeTracker: com.motorola.launcher3:d9da14d9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.jio.media.jiobeats, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.jio.jse, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.jeffprod.cubesolver, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.ixigo.train.ixitrain, but found with extended search.
+02-25 22:44:17.030  1867  1891 W PackageManager: Missing required system package: com.internshala.app, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.instagram.barcelona, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.instagram.android, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.inmobi.weather, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.indeed.android.jobsearch, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.gov.ssc, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.podcasts, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.nbu.paisa.user, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.fitness, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.chromecast.app, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.bard, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.authenticator2, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.adm, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.fss.iob6, but found with extended search.
+02-25 22:44:17.031  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=3
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.fsn.nykaa, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.freelancer.android.messenger, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.fourtechnologies.mynetdiary.ad, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.flipkart.android, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.facebook.orca, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.facebook.katana, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.example.srgian1, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.eci.citizen, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.digilocker.android, but found with extended search.
+02-25 22:44:17.031  1867  1891 W PackageManager: Missing required system package: com.cv.docscanner, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.cpplusworld.ezykamp, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.bt.bms, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.block.juggle, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.bewakoof.bewakoof, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.bergervis, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.bankofbaroda.mconnect, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.balaji.alt, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.application.zomato, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.amazon.avod.thirdpartyclient, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: app.netmirror.netmirrornew, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: app.netmirror.netmirror, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: ai.x.grok, but found with extended search.
+02-25 22:44:17.032  1867  2656 W ParceledListSlice: Element #34 is 21112 bytes.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: in.indwealth, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.video.fun.app, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.truecaller, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.spotify.music, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.snapchat.android, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.opera.browser, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.jio.myjio, but found with extended search.
+02-25 22:44:17.032  1867  1891 W PackageManager: Missing required system package: com.grofers.customerapp.lit, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.grofers.customerapp, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.photosgo, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.magazines, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.docs.editors.slides, but found with extended search.
+02-25 22:44:17.033 24057 24057 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2113 
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.docs.editors.sheets, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.google.android.apps.docs.editors.docs, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.crunchyroll.crunchyroid, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.canva.editor, but found with extended search.
+02-25 22:44:17.033  1867  1891 W PackageManager: Missing required system package: com.brave.browser, but found with extended search.
+02-25 22:44:17.033 24057 24057 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+02-25 22:44:17.033  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.034 24057 24057 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1384 onStartInput(EditorInfo{EditorInfo{packageName=com.motorola.launcher3, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+02-25 22:44:17.035 24057 24057 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+02-25 22:44:17.036  1867  2656 W PackageConfigPersister: App-specific configuration not found for packageName: com.motorola.launcher3 and userId: 0
+02-25 22:44:17.038  1867  2005 W WindowManager: Failed looking up window session=Session{156e83c 2325:u0a10308} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6924 com.android.server.wm.Session.setOnBackInvokedCallbackInfo:1065 android.view.IWindowSession$Stub.onTransact:1258 
+02-25 22:44:17.038  1867  2005 W WindowManager: win is null client=android.os.BinderProxy@2e2c240
+02-25 22:44:17.038  1867  2005 I WindowManager: setOnBackInvokedCallback(): No window state for package:com.android.systemui
+02-25 22:44:17.040  1310  2889 I SurfaceFlinger: setDesiredDisplayModeSpecs: calling_process=system_server
+02-25 22:44:17.044  1310  1310 I SurfaceFlinger: setDesiredDisplayModeSpecs: policy={defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+02-25 22:44:17.044  1310  1310 D SurfaceFlinger: setDesiredDisplayModeSpecs[30~120]: by process 1867 uid 1000 for display 0
+02-25 22:44:17.044  1310  1310 D RefreshRateSelector: constructAvailableRefreshRates: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr} 
+02-25 22:44:17.045  1867  2470 W ParceledListSlice: Element #52 is 16852 bytes.
+02-25 22:44:17.045  1310  1310 D RefreshRateSelector: primary render rates: {fps=30.00 Hz, modePtr={id=3, vsyncRate=30.00 Hz, peakRefreshRate=30.00 Hz}} {fps=40.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} {fps=45.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=60.00 Hz, modePtr={id=2, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}} {fps=90.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=120.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} , isVrrDevice? 0
+02-25 22:44:17.045  1310  1310 D RefreshRateSelector: app request render rates: {fps=30.00 Hz, modePtr={id=3, vsyncRate=30.00 Hz, peakRefreshRate=30.00 Hz}} {fps=40.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} {fps=45.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=60.00 Hz, modePtr={id=2, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}} {fps=90.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}} {fps=120.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}} , isVrrDevice? 0
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: constructAvailableRefreshRates: Found m90HzRefreshRateModeOpt at index 1
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: constructAvailableRefreshRates: Found m60HzRefreshRateModeOpt at index 2
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: constructAvailableRefreshRates: Found m90HzRefreshRateModeOpt at index 1
+02-25 22:44:17.045  1310  1310 D RefreshRateSelector: Special render rates: 
+02-25 22:44:17.045  1310  1310 D RefreshRateSelector: found  TouchBoostRefreshRate: {fps=90.00 Hz, modePtr={id=1, vsyncRate=90.00 Hz, peakRefreshRate=90.00 Hz}}
+02-25 22:44:17.045  1310  1310 D RefreshRateSelector: found  ScrollBoostRefreshRate: {fps=120.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}}
+02-25 22:44:17.045  1310  1310 D RefreshRateSelector: [90:120:0]: mTouchBoostRefreshRateAvailable=1, mScrollBoostRefreshRateAvailable=1, mTouchOnBlankNotBoostRefreshRateAvailable=0
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: Display 0 policy changed
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr}
+02-25 22:44:17.045  1310  1310 I RefreshRateSelector: 1 mode changes were performed under the previous policy
+02-25 22:44:17.045  1310  1310 D SurfaceFlinger: Setting desired display mode specs: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[30.00 Hz, 120.00 Hz], render=[30.00 Hz, 120.00 Hz]}, appRequestRanges={physical=[0.00 Hz, 120.00 Hz], render=[0.00 Hz, 120.00 Hz]} idleScreenConfig=nullptr} for display 0
+02-25 22:44:17.045  1310  1310 I SurfaceFlinger: Switching to Scheduler preferred mode 0 (120.00 Hz) for display 0
+02-25 22:44:17.045  1310  1310 D DisplayModeController: setDesiredMode 0 {mode={fps=120.00 Hz, modePtr={id=0, vsyncRate=120.00 Hz, peakRefreshRate=120.00 Hz}}, emitEvent=true, force=false}
+02-25 22:44:17.045  1867  2470 W ParceledListSlice: Element #53 is 17268 bytes.
+02-25 22:44:17.045  1310  1310 D Scheduler: MtkOverrideDuration: update vsync 120
+02-25 22:44:17.045  1310  1310 D Scheduler: MtkOverrideDuration: reset override duration
+02-25 22:44:17.045  1310  1310 I PowerHalWrapper: updateFps(): 120
+02-25 22:44:17.046  1867  2470 W ParceledListSlice: Element #54 is 16736 bytes.
+02-25 22:44:17.052 16366 16408 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/2/[-1,-1]/[1,1]
+02-25 22:44:17.054  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=4
+02-25 22:44:17.055  1310  1310 I BufferQueueProducer: [Wallpaper BBQ wrapper#3676](this:0xb4000074a6916020,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=0.01 dur=2051002.63 max=2050304.99 min=41.12
+02-25 22:44:17.056  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Splash Screen com.srgian.app#4953, layerId=4953, parentId=0
+02-25 22:44:17.057  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges changing active mode from 2(60.00 Hz:0) to 0(120.00 Hz:0) for display 0
+02-25 22:44:17.057  1195  1680 I hwcomposer: [HWC] (0) displaySetActiveConfig config:0  
+02-25 22:44:17.057  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges active mode changed to 0(120.00 Hz) for display 0. mBrightnessDimingCnt=0
+02-25 22:44:17.057  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.071  1310  1310 I PowerHalWrapper: updateFps(): 120
+02-25 22:44:17.071  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=5
+02-25 22:44:17.071  1867  1897 I DisplayDeviceRepository: Display device changed render timings: "Built-in Screen", renderFrameRate=120.00001, presentationDeadlineNanos=22000000, appVsyncOffsetNanos=-8000000
+02-25 22:44:17.073  1867  2229 D AudioSystem: +setParameters(): screen_state=on 
+02-25 22:44:17.073  1867  1897 D DisplayManagerService: Ignore redundant display event 0/2 to 10234/3267
+02-25 22:44:17.073  1867  1897 D DisplayManagerService: Ignore redundant display event 0/2 to 10335/9634
+02-25 22:44:17.074  1867  1897 D DisplayManagerService: Ignore redundant display event 0/2 to 10065/25278
+02-25 22:44:17.074  1867  1897 D DisplayManagerService: Ignore redundant display event 0/2 to 10367/26047
+02-25 22:44:17.074  1867  1925 D BrightnessThermalClamper: Thermal status observer already started
+02-25 22:44:17.074  1310  1310 I BufferQueueDebug: [Splash Screen com.srgian.app#4953](this:0xb4000074a6d8a020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:17.074 14622 15491 D MCLOG   : [BrightnessTrigger] onDisplayChanged displayId = 0
+02-25 22:44:17.075  1310  1310 I SurfaceFlinger: initiateDisplayModeChanges changing active mode from 0(120.00 Hz:0) to 0(120.00 Hz:0) for display 0
+02-25 22:44:17.075  1310  1310 I PowerHalWrapper: updateFps(): 120
+02-25 22:44:17.075  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.076 14622 15491 D MCLOG   : [BrightnessManager] displayId = 0 brightness = 0.285155 nit = 131.48451 level = br2
+02-25 22:44:17.078  1187 22838 D AudioALSAHardware: +setParameters(): screen_state=on
+02-25 22:44:17.079  1187 22838 D AudioALSAStreamOut: +setScreenState(), flag 2, mode 1
+02-25 22:44:17.079  1187 22838 D AudioALSAStreamOut: +setScreenState(), flag 8, mode 1
+02-25 22:44:17.079  1187 22838 D AudioALSAStreamOut: +setScreenState(), flag 4, mode 1
+02-25 22:44:17.079  1187 22838 D AudioALSAStreamOut: +setScreenState(), flag 32768, mode 1
+02-25 22:44:17.079  1187 22838 D AudioALSAStreamOut: +setScreenState(), flag 65536, mode 1
+02-25 22:44:17.079  1187 22838 D AudioALSAHardware: -setParameters(): screen_state=on
+02-25 22:44:17.081  1187 22838 W BTAudioHw: adev_set_parameterserror paremeter : : ParamsMap=[key: 'screen_state' value: 'on'
+02-25 22:44:17.081  1187 22838 W BTAudioHw: ]
+02-25 22:44:17.087  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=6
+02-25 22:44:17.088  2325  2378 D WindowManagerShell: onKeepClearAreasChanged: restricted={Rect(14, 2014 - 1066, 2320)}, unrestricted={}
+02-25 22:44:17.088  2325  2378 D WindowManagerShell: onKeepClearAreasChanged: restricted={Rect(12, 2018 - 1068, 2324)}, unrestricted={}
+02-25 22:44:17.088  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.091  1392  1392 I FPSGO   : fpsgo_boost_sched_idle_prefer:1
+02-25 22:44:17.091  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:1392
+02-25 22:44:17.092  1392  1392 I mtkpower_client: ret_hdl:34828
+02-25 22:44:17.092  1392  1392 I FPSGO   : perfLockAcq hdl:34828
+02-25 22:44:17.092  1392  1392 I FPSGO   : fpsgo_boost_sched_rate_ns:0
+02-25 22:44:17.092  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:12, tid:1392
+02-25 22:44:17.093  1249  1311 I libPowerHal: [perfLockAcq] idx:2 hdl:34828 hint:-1 pid:1392 duration:0 lock_user:fpsgo => ret_hdl:34828
+02-25 22:44:17.093  1249  1311 I libPowerHal: [PE] fpsgo update cmd:1404500 param:1
+02-25 22:44:17.093  1249  1311 I libPowerHal: [perfLockRel] hdl:34823, idx:-1
+02-25 22:44:17.094  1392  1392 I mtkpower_client: ret_hdl:34829
+02-25 22:44:17.094  1392  1392 I FPSGO   : perfLockAcq hdl:34829
+02-25 22:44:17.094  1249  1311 I libPowerHal: cmdSetting - unknown cmd:1438500, scmd:(null) ,param_1:0
+02-25 22:44:17.094  1249  1311 I libPowerHal: cmdSetting - unknown cmd:1438800, scmd:(null) ,param_1:0
+02-25 22:44:17.094  1249  1311 I libPowerHal: [perfLockAcq] idx:5 hdl:34829 hint:-1 pid:1392 duration:0 lock_user:fpsgo => ret_hdl:34829
+02-25 22:44:17.101  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=7
+02-25 22:44:17.102  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.108  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.109  1392  1392 I mtkpower_client: ret_hdl:34830
+02-25 22:44:17.109  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=8
+02-25 22:44:17.109  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34830 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34830
+02-25 22:44:17.110  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.117  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=9
+02-25 22:44:17.118  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.126  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=10
+02-25 22:44:17.127  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.134  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=11
+02-25 22:44:17.135  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.142  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=12
+02-25 22:44:17.143  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.150  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=13
+02-25 22:44:17.151  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.159  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=14
+02-25 22:44:17.160  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.167  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=15
+02-25 22:44:17.168  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.169  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34830, tid:1392
+02-25 22:44:17.170  1249  1311 I libPowerHal: [perfLockRel] hdl:34830, idx:6
+02-25 22:44:17.175  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=16
+02-25 22:44:17.176  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.184  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=17
+02-25 22:44:17.184  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.185  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.186  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34831 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34831
+02-25 22:44:17.186  1392  1392 I mtkpower_client: ret_hdl:34831
+02-25 22:44:17.187  2325  2378 D WindowManagerShell: onKeepClearAreasChanged: restricted={Rect(0, 2036 - 1080, 2350)}, unrestricted={}
+02-25 22:44:17.192  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=18
+02-25 22:44:17.192  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.200  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=19
+02-25 22:44:17.201  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.203  2325  2378 D WindowManagerShell: onKeepClearAreasChanged: restricted={Rect(0, 2037 - 1080, 2350)}, unrestricted={}
+02-25 22:44:17.208  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=20
+02-25 22:44:17.209  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.217  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=21
+02-25 22:44:17.217  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34831, tid:1392
+02-25 22:44:17.218  1249  1311 I libPowerHal: [perfLockRel] hdl:34831, idx:6
+02-25 22:44:17.218  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.225  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=22
+02-25 22:44:17.226  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.233  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=23
+02-25 22:44:17.233  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.234  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.234  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34832 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34832
+02-25 22:44:17.234  1392  1392 I mtkpower_client: ret_hdl:34832
+02-25 22:44:17.242  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=24
+02-25 22:44:17.242  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.242  2325  2378 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#342) android.os.BinderProxy@133087d@0
+02-25 22:44:17.244  1867  1894 V WindowManager: Finish Transition (#342): created at 02-25 22:44:16.914 collect-started=0.072ms request-sent=0.109ms started=4.297ms ready=31.15ms sent=62.56ms finished=329.364ms
+02-25 22:44:17.246  1310  1382 I SurfaceFlinger: onHandleDestroyed: name=1447bc5 ActivityRecordInputSink com.srgian.app/.MainActivity#4957, layerId=4957, parentId=0
+02-25 22:44:17.247  1310  1382 I BufferQueueDebug: [Task=1896#4964](this:0xb4000074a6d8a020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1310:/system/bin/surfaceflinger)
+02-25 22:44:17.249  2325  2378 V WindowManagerShell: Track 0 became idle
+02-25 22:44:17.250 25859 26041 W MotoFreeForm: [FreeFormController] onTaskRemoved 1896
+02-25 22:44:17.250  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=25
+02-25 22:44:17.250 25859 26041 W MotoFreeForm: [FreeFormController] onTaskRemoved 1896
+02-25 22:44:17.250  2325  2378 V WindowManagerShell: All active transition animations finished
+02-25 22:44:17.251  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Transition Root: Task=1#4960, layerId=4960, parentId=0
+02-25 22:44:17.251  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=f3c6579 Splash Screen com.srgian.app#4952, layerId=4952, parentId=0
+02-25 22:44:17.251 16366 16366 I TopTaskTracker: onTaskRemoved: taskId=1896
+02-25 22:44:17.251 16366 16366 I TopTaskTracker: onTaskRemoved: taskId=1896
+02-25 22:44:17.251  1867  2656 W UserManagerService: Requested status bar icon for non-badged user 0
+02-25 22:44:17.251  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.252  1867  1897 I DisplayDeviceRepository: Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:0", 1080 x 2400, modeId 1, renderFrameRate 120.00001, defaultModeId 1, userPreferredModeId -1, supportedModes [{id=1, width=1080, height=2400, fps=120.00001, vsync=120.00001, synthetic=false, alternativeRefreshRates=[30.000002, 60.0, 90.0], supportedHdrTypes=[2, 3, 4]}, {id=2, width=1080, height=2400, fps=90.0, vsync=90.0, synthetic=false, alternativeRefreshRates=[30.000002, 60.0, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=3, width=1080, height=2400, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[30.000002, 90.0, 120.00001], supportedHdrTypes=[2, 3, 4]}, {id=4, width=1080, height=2400, fps=30.000002, vsync=30.000002, synthetic=false, alternativeRefreshRates=[60.0, 90.0, 120.00001], supportedHdrTypes=[2, 3, 4]}], supportedReadyForModes [], colorMode 0, supportedColorModes [0, 7, 9], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported false, gameContentTypeSupported false, density 400, 405.103 x 405.103 dpi, appVsyncOff -8000000, presDeadline 22000000, cutout DisplayCutout{insets=Rect(0, 117 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(495, 0 - 580, 117), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.5} cutoutSpec={M -40,0 L 40,0 L 40,117 L -45,117 Z} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0}, deviceProductInfo null, state ON, committedState ON, frameRateOverride {uid=10284 frameRateHz=120.00001} , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.4, hdrSdrRatio 1.0, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=95, center=Point(95, 95)}, RoundedCorner{position=TopRight, radius=95, center=Point(985, 95)}, RoundedCorner{position=BottomRight, radius=95, center=Point(985, 2305)}, RoundedCorner{position=BottomLeft, radius=95, center=Point(95, 2305)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+02-25 22:44:17.253  1867  4334 W UserManagerService: Requested status bar icon for non-badged user 0
+02-25 22:44:17.258  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=26
+02-25 22:44:17.259  1310  1310 I BufferQueueDebug: [f3c6579 Splash Screen com.srgian.app#4952](this:0xb4000074a6d64020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:17.259  1310  1310 I BufferQueueDebug: [Transition Root: Task=1#4960](this:0xb4000074a6e1d020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:17.259  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=Task=1896#4964, layerId=4964, parentId=0
+02-25 22:44:17.259  1310  1310 I SurfaceFlinger: onHandleDestroyed: name=ActivityRecord{177523c u0 com.srgian.app/.MainActivity#4951, layerId=4951, parentId=0
+02-25 22:44:17.259  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.267  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=27
+02-25 22:44:17.268  1310  1310 I BufferQueueDebug: [1447bc5 ActivityRecordInputSink com.srgian.app/.MainActivity#4957](this:0xb4000074a6d52820,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:17.268  1310  1310 I BufferQueueDebug: [ActivityRecord{177523c u0 com.srgian.app/.MainActivity#4951](this:0xb4000074a6d48020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:17.268  1310  1310 I BufferQueueDebug: [Task=1896#4964](this:0xb4000074a6d8a020,id:-1,api:0,p:-1,c:1310) onDestructor()
+02-25 22:44:17.268  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.276  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34832, tid:1392
+02-25 22:44:17.277  1249  1311 I libPowerHal: [perfLockRel] hdl:34832, idx:6
+02-25 22:44:17.278  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.293  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.293  1392  1392 I mtkpower_client: ret_hdl:34833
+02-25 22:44:17.293  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34833 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34833
+02-25 22:44:17.344 27812 27816 W .livewallpaper3: Reducing the number of considered missed Gc histogram windows from 205 to 100
+02-25 22:44:17.357  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34833, tid:1392
+02-25 22:44:17.357  1249  1311 I libPowerHal: [perfLockRel] hdl:34833, idx:6
+02-25 22:44:17.361  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.373  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.374 18266 23203 I NearbyMediums: No BLE Fast/GATT advertisements found in the latest cycle.
+02-25 22:44:17.374  1392  1392 I mtkpower_client: ret_hdl:34834
+02-25 22:44:17.374 18266 23203 I NearbyMediums: Current Tracked Scanning Clients are : {NearbyConnections.EnvironmentMonitor, NearbySharing}
+02-25 22:44:17.374  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34834 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34834
+02-25 22:44:17.399  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34834, tid:1392
+02-25 22:44:17.400  1249  1311 I libPowerHal: [perfLockRel] hdl:34834, idx:6
+02-25 22:44:17.403  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.415  1867  1897 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{177523c u0 com.srgian.app/.MainActivity t-1 f}}
+02-25 22:44:17.416  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.416  1867  2324 I PowerHalWrapper: amsBoostNotify pid:16366,activity:com.android.launcher3.CustomizationPanelLauncher, package:com.motorola.launcher3, mProcessCreatePackcom.srgian.app 
+02-25 22:44:17.416  1867  2324 I PowerHalWrapper: state: 1 
+02-25 22:44:17.417  1392  1392 I mtkpower_client: ret_hdl:34835
+02-25 22:44:17.417  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34835 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34835
+02-25 22:44:17.418  1867  2324 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher pid=16366 activityId:259214450 state:1
+02-25 22:44:17.418  1867  2324 I mtkpower_client: [Legacy][PowerHal_Wrap_notifyAppState] com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher pid=16366 state:259214450
+02-25 22:44:17.418  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.motorola.launcher3, act:com.android.launcher3.CustomizationPanelLauncher, state:1, pid:16366, uid:10280, fps:-1
+02-25 22:44:17.418  1249  1311 I libPowerHal: [perfNotifyAppState] foreground:com.motorola.launcher3, pid:16366, uid:10280
+02-25 22:44:17.419  1867  2324 I PowerHalWrapper: amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:true 
+02-25 22:44:17.419  1249  1311 I UxUtility: notifyForegroundApp pack:com.motorola.launcher3, uid:10280
+02-25 22:44:17.419  1249  1311 I TouchUtility: notifyAppState error = NULL
+02-25 22:44:17.419  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:17.419  1249  1257 I mtkpower@impl: [notifyAppState] pc:0, com.srgian.app => com.motorola.launcher3
+02-25 22:44:17.419  3412  4568 D GameMode: isScreenUnlocked: true
+02-25 22:44:17.420  3412  3412 D GameMode: exiting game mode
+02-25 22:44:17.423  3412  3412 D GameMode: isFeatureSupported: true
+02-25 22:44:17.424  3412  3412 D GameMode: isFeatureSupported: true
+02-25 22:44:17.425  2532  2532 D GameModeDetector: notifyGameModeStatusValue, value=false
+02-25 22:44:17.425  2532  2532 D DaxService: sendGameModeIntent, state=false
+02-25 22:44:17.426  3412  3412 D GameMode: isFeatureSupported: true
+02-25 22:44:17.430  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34835, tid:1392
+02-25 22:44:17.431  1249  1311 I libPowerHal: [perfLockRel] hdl:34835, idx:6
+02-25 22:44:17.433 25783 25803 D MotoDolbyUI: getDeviceType, active device is 0x2
+02-25 22:44:17.434 25783 25803 D MotoDolbyUI: getDeviceType, active device is 0x2
+02-25 22:44:17.436  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.439  2532  2665 I AudioEffect: getParameter: param: 5, param2: -1
+02-25 22:44:17.440  1187  2664 I EffectsFactory: Effect_Command(): self = 0xb4000074aa433460, cmdCode = 8
+02-25 22:44:17.440  1187  2664 D DlbDapEffectContext: DapEffectContext[0xb4000074b00ac300] getDapParameter() outval size = 12, ret = 0
+02-25 22:44:17.441  2532  2665 I AudioEffect: getParameter: param: 167772165, param2: -1
+02-25 22:44:17.441  1187  2664 I EffectsFactory: Effect_Command(): self = 0xb4000074aa433460, cmdCode = 8
+02-25 22:44:17.442  1187  2664 D DlbDapEffectContext: DapEffectContext[0xb4000074b00ac300] getDapParameter() outval size = 12, ret = 0
+02-25 22:44:17.442  2532  2665 D DolbyAudioEffectHelper: getDolbyStatus enabled=true profile=0
+02-25 22:44:17.442  2532  2665 D DolbyProvider: true, profile=0
+02-25 22:44:17.447  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.447  1392  1392 I mtkpower_client: ret_hdl:34836
+02-25 22:44:17.448  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34836 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34836
+02-25 22:44:17.467  9191  9191 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+02-25 22:44:17.469  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.470  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34836, tid:1392
+02-25 22:44:17.470  1249  1311 I libPowerHal: [perfLockRel] hdl:34836, idx:6
+02-25 22:44:17.484  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.485  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34837 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34837
+02-25 22:44:17.485  1392  1392 I mtkpower_client: ret_hdl:34837
+02-25 22:44:17.487 12520 14789 D AssistReceiver: call: lightWakeup | null | null
+02-25 22:44:17.503  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34837, tid:1392
+02-25 22:44:17.504  1249  1311 I libPowerHal: [perfLockRel] hdl:34837, idx:6
+02-25 22:44:17.511  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.520  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.520  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34838 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34838
+02-25 22:44:17.521  1392  1392 I mtkpower_client: ret_hdl:34838
+02-25 22:44:17.531  1867  1891 D FileUtils: Rounded bytes from 7982100480 to 8000000000
+02-25 22:44:17.534  1867  1891 D FileUtils: Rounded bytes from 7982100480 to 8000000000
+02-25 22:44:17.539  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34838, tid:1392
+02-25 22:44:17.540  1249  1311 I libPowerHal: [perfLockRel] hdl:34838, idx:6
+02-25 22:44:17.541 18266 26490 W AppDoctorManager: AppDoctor notified of a local app error detected [CONTEXT service_id=256 ]
+02-25 22:44:17.544  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.556  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.557  1392  1392 I mtkpower_client: ret_hdl:34839
+02-25 22:44:17.557  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34839 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34839
+02-25 22:44:17.577  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34839, tid:1392
+02-25 22:44:17.578  1249  1311 I libPowerHal: [perfLockRel] hdl:34839, idx:6
+02-25 22:44:17.585  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.593  1203  1244 W AString : ctor got NULL, using empty string instead
+02-25 22:44:17.593  1203  1244 I SensorSavedChannel: [-18,176,-13,-5836,-3177,1137]==>gyro_temp.json
+02-25 22:44:17.594  1203  1244 W AString : ctor got NULL, using empty string instead
+02-25 22:44:17.594  1203  1244 I SensorSavedChannel: [-6251,1589,772]==>gyro_bias.json
+02-25 22:44:17.594  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.595  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34840 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34840
+02-25 22:44:17.595  1392  1392 I mtkpower_client: ret_hdl:34840
+02-25 22:44:17.617  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34840, tid:1392
+02-25 22:44:17.618  1249  1311 I libPowerHal: [perfLockRel] hdl:34840, idx:6
+02-25 22:44:17.619  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.634  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.634  1392  1392 I mtkpower_client: ret_hdl:34841
+02-25 22:44:17.635  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34841 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34841
+02-25 22:44:17.658  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34841, tid:1392
+02-25 22:44:17.659  1249  1311 I libPowerHal: [perfLockRel] hdl:34841, idx:6
+02-25 22:44:17.660  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.675  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.675  1392  1392 I mtkpower_client: ret_hdl:34842
+02-25 22:44:17.675  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34842 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34842
+02-25 22:44:17.690  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34842, tid:1392
+02-25 22:44:17.691  1249  1311 I libPowerHal: [perfLockRel] hdl:34842, idx:6
+02-25 22:44:17.693  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.707  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.707  1392  1392 I mtkpower_client: ret_hdl:34843
+02-25 22:44:17.708  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34843 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34843
+02-25 22:44:17.728  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34843, tid:1392
+02-25 22:44:17.729  1249  1311 I libPowerHal: [perfLockRel] hdl:34843, idx:6
+02-25 22:44:17.735  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.745  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.746  1392  1392 I mtkpower_client: ret_hdl:34844
+02-25 22:44:17.746  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34844 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34844
+02-25 22:44:17.766  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34844, tid:1392
+02-25 22:44:17.767  1249  1311 I libPowerHal: [perfLockRel] hdl:34844, idx:6
+02-25 22:44:17.768  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.783  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.784  1392  1392 I mtkpower_client: ret_hdl:34845
+02-25 22:44:17.784  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34845 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34845
+02-25 22:44:17.803  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34845, tid:1392
+02-25 22:44:17.804  1249  1311 I libPowerHal: [perfLockRel] hdl:34845, idx:6
+02-25 22:44:17.809  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.820  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.821  1392  1392 I mtkpower_client: ret_hdl:34846
+02-25 22:44:17.821  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34846 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34846
+02-25 22:44:17.836  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34846, tid:1392
+02-25 22:44:17.836  1249  1311 I libPowerHal: [perfLockRel] hdl:34846, idx:6
+02-25 22:44:17.842  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.847  1249  1275 I libPerfCtl: xgfGetFPS pid:2325 fps:72
+02-25 22:44:17.847  1249  1275 I libPerfCtl: xgfGetFPS pid:16366 fps:95
+02-25 22:44:17.847  1249  1275 I libPowerHal: [updateFPS] pid(16366) : -1 => 90
+02-25 22:44:17.847  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.motorola.launcher3, act:com.android.launcher3.CustomizationPanelLauncher, state:5, pid:16366, uid:10280, fps:90
+02-25 22:44:17.848  1249  1311 I UxUtility: notifyForegroundApp pack:com.motorola.launcher3, uid:10280
+02-25 22:44:17.848  1249  1311 I TouchUtility: notifyAppState error = NULL
+02-25 22:44:17.848  1249  1275 I libPerfCtl: xgfGetFPS pid:16467 fps:-1
+02-25 22:44:17.848  1249  1275 I libPerfCtl: xgfGetFPS pid:27812 fps:22
+02-25 22:44:17.852  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.853  1392  1392 I mtkpower_client: ret_hdl:34847
+02-25 22:44:17.853  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34847 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34847
+02-25 22:44:17.874  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34847, tid:1392
+02-25 22:44:17.874  1249  1311 I libPowerHal: [perfLockRel] hdl:34847, idx:6
+02-25 22:44:17.876  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.879  1310  1310 I BufferQueueProducer: [FramebufferSurface](this:0xb4000074da3806d0,id:-1,api:1,p:1310,c:1310) queueBuffer: fps=49.72 dur=1025.81 max=82.12 min=7.16
+02-25 22:44:17.888  1195  1680 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:49.574856,dur:1028.75,max:83.21,min:8.13  
+02-25 22:44:17.890  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.891  1392  1392 I mtkpower_client: ret_hdl:34848
+02-25 22:44:17.891  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34848 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34848
+02-25 22:44:17.911  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34848, tid:1392
+02-25 22:44:17.911  1249  1311 I libPowerHal: [perfLockRel] hdl:34848, idx:6
+02-25 22:44:17.917  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.927  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.928  1392  1392 I mtkpower_client: ret_hdl:34849
+02-25 22:44:17.928  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34849 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34849
+02-25 22:44:17.943  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34849, tid:1392
+02-25 22:44:17.943  1249  1311 I libPowerHal: [perfLockRel] hdl:34849, idx:6
+02-25 22:44:17.950  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:17.959  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:17.960  1392  1392 I mtkpower_client: ret_hdl:34850
+02-25 22:44:17.960  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34850 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34850
+02-25 22:44:17.993  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34850, tid:1392
+02-25 22:44:17.994  1249  1311 I libPowerHal: [perfLockRel] hdl:34850, idx:6
+02-25 22:44:18.000  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.009  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:18.010  1392  1392 I mtkpower_client: ret_hdl:34851
+02-25 22:44:18.010  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34851 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34851
+02-25 22:44:18.029  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34851, tid:1392
+02-25 22:44:18.029  1249  1311 I libPowerHal: [perfLockRel] hdl:34851, idx:6
+02-25 22:44:18.033  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.045  1392  1392 I mtkpower_client: perf_lock_acq, hdl:0, dur:30000, num:2, tid:1392
+02-25 22:44:18.046  1392  1392 I mtkpower_client: ret_hdl:34852
+02-25 22:44:18.046  1249  1311 I libPowerHal: [perfLockAcq] idx:6 hdl:34852 hint:-1 pid:1392 duration:30000 lock_user:fpsgo => ret_hdl:34852
+02-25 22:44:18.063  1392  1392 I mtkpower_client: perf_lock_rel, hdl:34852, tid:1392
+02-25 22:44:18.064  1249  1311 I libPowerHal: [perfLockRel] hdl:34852, idx:6
+02-25 22:44:18.066  1310  1310 I BufferQueueProducer: [Wallpaper BBQ wrapper#3676](this:0xb4000074a6916020,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=23.73 dur=1011.21 max=82.97 min=33.10
+02-25 22:44:18.067  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.097  2472 25020 W AlarmManager: Unrecognized alarm listener com.android.networkstack.android.net.ip.IpClientLinkObserver$Dhcp6PdPreferredPrefixAlarmListener@b4e60d6
+02-25 22:44:18.100  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.134  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.166  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.208  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.241  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.282  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.324  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.357  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.399  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.432  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.465  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.498  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.540  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.553  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=28
+02-25 22:44:18.553  1310  1310 I BufferQueueProducer: [com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921](this:0xb4000074a6a15020,id:-1,api:0,p:-1,c:1310) queueBuffer: fps=17.20 dur=1569.58 max=1285.31 min=7.94
+02-25 22:44:18.553  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.561  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=29
+02-25 22:44:18.561  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.569  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=30
+02-25 22:44:18.570  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.577  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=31
+02-25 22:44:18.578  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.586  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=32
+02-25 22:44:18.586  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.594  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=33
+02-25 22:44:18.594  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.602  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=34
+02-25 22:44:18.603  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.611  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=35
+02-25 22:44:18.611  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.619  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=36
+02-25 22:44:18.619  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.627  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=37
+02-25 22:44:18.628  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.636  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=38
+02-25 22:44:18.636  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.644  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=39
+02-25 22:44:18.644  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.652  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=40
+02-25 22:44:18.652  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.660  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=41
+02-25 22:44:18.661  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.669  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=42
+02-25 22:44:18.669  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.677  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=43
+02-25 22:44:18.678  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.685  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=44
+02-25 22:44:18.686  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.694  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=45
+02-25 22:44:18.694  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.702  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=46
+02-25 22:44:18.702  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.710  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=47
+02-25 22:44:18.711  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.718  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=48
+02-25 22:44:18.719  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.727  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=49
+02-25 22:44:18.727  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.735  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=50
+02-25 22:44:18.735  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.743  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=51
+02-25 22:44:18.744  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.752  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=52
+02-25 22:44:18.752  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.760  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=53
+02-25 22:44:18.760  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.768  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=54
+02-25 22:44:18.769  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.776  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=55
+02-25 22:44:18.777  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.785  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=56
+02-25 22:44:18.785  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.793  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=57
+02-25 22:44:18.794  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.801  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=58
+02-25 22:44:18.802  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.810  1310  1310 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher#4921 parentId=4806} producedId=17 frameNumber=968 -> producedId=17 frameNumber=59
+02-25 22:44:18.810  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.838  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.847  1249  1275 I libPerfCtl: xgfGetFPS pid:2325 fps:-1
+02-25 22:44:18.847  1249  1275 I libPerfCtl: xgfGetFPS pid:16366 fps:120
+02-25 22:44:18.847  1249  1275 I libPowerHal: [updateFPS] pid(16366) : 90 => 120
+02-25 22:44:18.848  1249  1311 I libPowerHal: [perfNotifyAppState] pack:com.motorola.launcher3, act:com.android.launcher3.CustomizationPanelLauncher, state:5, pid:16366, uid:10280, fps:120
+02-25 22:44:18.848  1249  1311 I UxUtility: notifyForegroundApp pack:com.motorola.launcher3, uid:10280
+02-25 22:44:18.848  1249  1311 I TouchUtility: notifyAppState error = NULL
+02-25 22:44:18.848  1249  1275 I libPerfCtl: xgfGetFPS pid:16467 fps:-1
+02-25 22:44:18.848  1249  1275 I libPerfCtl: xgfGetFPS pid:27812 fps:26
+02-25 22:44:18.858  1249  1311 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:34824
+02-25 22:44:18.858  1249  1311 I libPowerHal: [perfLockRel] hdl:34824, idx:1
+02-25 22:44:18.858  1249  1311 I libPowerHal: [unsetGPUFreq] current min:23, max:0; scn_gpu_min:23, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+02-25 22:44:18.858  1249  1311 I libPowerHal: LAUNCH: set gpu opp level: 36
+02-25 22:44:18.859  1249  1311 I libPowerHal: LAUNCH: set gpu opp level max: 0
+02-25 22:44:18.859  1249  1311 I libPowerHal: [setGPUFreq] Soft min/max = (36, 0); Hard min/max = (36, 0)
+02-25 22:44:18.859  1249  1311 I libPowerHal: [setGPUFreq] final min/max = (36, 0)
+02-25 22:44:18.859  1249  1311 I libPowerHal: LAUNCH: set gpu opp level: 36
+02-25 22:44:18.859  1249  1311 I libPowerHal: LAUNCH: set gpu opp level max: 0
+02-25 22:44:18.860  1249  1311 I libPowerHal: set_data_partition_boost: value:0, scn:0xb40000775b166aa0
+02-25 22:44:18.860  1249  1311 I libPowerHal: set_f2fs_current_flush_merge:0
+02-25 22:44:18.860  1249  1311 I libPowerHal: [PD] LAUNCH update cmd:2c14000 param:0
+02-25 22:44:18.872  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.905  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.907  1310  1310 I BufferQueueProducer: [FramebufferSurface](this:0xb4000074da3806d0,id:-1,api:1,p:1310,c:1310) queueBuffer: fps=51.53 dur=1028.62 max=49.75 min=7.00
+02-25 22:44:18.917  1195  1680 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:51.511631,dur:1028.89,max:49.79,min:8.17  
+02-25 22:44:18.946  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:18.988  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:19.021  1310  1310 E HWC2    : Invalid CT ID. displayId: 0
+02-25 22:44:19.054  1310  1310 E HWC2    : Invalid CT ID. displayId: 0

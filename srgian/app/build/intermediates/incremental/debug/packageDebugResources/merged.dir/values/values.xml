@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1E3A8A</color>
+    <color name="ic_launcher_foreground">#FFFFFF</color>
+    <string name="app_name">SRGian</string>
+    <style name="Theme.SRGian" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

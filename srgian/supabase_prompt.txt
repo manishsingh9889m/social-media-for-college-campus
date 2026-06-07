@@ -1,0 +1,31 @@
+You are a Supabase expert. I am building an Android application and need to set up the corresponding backend on Supabase. My Android app uses the following Supabase modules: **Authentication (with OAuth)**, **Postgrest (Database)**, **Storage**, and **Realtime**.
+
+Please provide a complete, step-by-step guide to configure a new Supabase project that will work with my application.
+
+Here are the required features:
+
+**1. Authentication:**
+*   Set up user authentication.
+*   Enable a third-party OAuth provider (e.g., Google).
+*   Specify where to find the **Redirect URL** in the Supabase dashboard, as I need to configure it in my Android app's manifest for the OAuth flow to work.
+*   Provide a basic security policy for user data.
+
+**2. Database (PostgreSQL):**
+*   Create a sample table named `posts`.
+*   The `posts` table should have the following columns:
+    *   `id` (primary key, auto-incrementing)
+    *   `created_at` (timestamp, defaults to now)
+    *   `content` (text)
+    *   `user_id` (UUID, foreign key referencing the `auth.users` table)
+*   Enable **Row Level Security (RLS)** on the `posts` table.
+*   Create two RLS policies for the `posts` table:
+    *   Allow authenticated users to `INSERT` new posts.
+    *   Allow users to `SELECT` only their own posts.
+*   Enable the **Realtime** functionality for the `posts` table so my app can listen for changes.
+
+**3. Storage:**
+*   Create a public storage bucket named `avatars`.
+*   Create a security policy for the `avatars` bucket that allows authenticated users to `SELECT`, `INSERT`, and `UPDATE` their own avatar images. The file path should be based on the user's ID.
+
+**4. API Keys:**
+*   Finally, tell me exactly where in the Supabase project settings to find the **Project URL** and the **anon (public) key**, as I need to add these to the `Constants.kt` file in my Android app.
